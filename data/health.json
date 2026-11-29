@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T03:04:25Z",
+ "generated": "2026-11-29T21:47:46Z",
  "market": {
   "session": "closed",
   "label": "Closed",
-  "now_et": "2026-11-28 22:04 EST",
+  "now_et": "2026-11-29 16:47 EST",
   "next": "pre-market open",
   "next_at_et": "2026-11-30 04:00 EST",
-  "minutes_to_next": 1795,
+  "minutes_to_next": 672,
   "last_close_et": "2026-11-27 13:00 EST",
   "max_expected_age_hours": 100
  },
@@ -20,7 +20,7 @@
  "files": {
   "quotes": {
    "present": true,
-   "updated": "2026-11-29T03:04:16Z",
+   "updated": "2026-11-29T21:47:38Z",
    "records": 35,
    "newest_record_age_days": 2,
    "sessions_behind_last_close": 0,
@@ -29,7 +29,7 @@
   "news": {
    "present": true,
    "status": "ok",
-   "updated": "2026-11-29T03:04:18Z",
+   "updated": "2026-11-29T21:47:40Z",
    "records": 13
   },
   "movers": {

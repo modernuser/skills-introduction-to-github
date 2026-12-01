@@ -1,148 +1,148 @@
 {
- "updated": "2026-11-28T07:44:04Z",
- "coverage": 500,
+ "updated": "2026-12-01T16:00:32Z",
+ "coverage": 501,
  "gainers": [
   {
-   "symbol": "COHR",
-   "name": "Coherent Corp.",
-   "sector": "Information Technology",
-   "close": 223.79,
-   "pct": 14.07
-  },
-  {
-   "symbol": "LITE",
-   "name": "Lumentum",
-   "sector": "Information Technology",
-   "close": 514.63,
-   "pct": 7.98
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "close": 192.42,
+   "pct": 18.03
   },
   {
    "symbol": "STX",
    "name": "Seagate Technology",
    "sector": "Information Technology",
-   "close": 509.66,
-   "pct": 7.9
+   "close": 563.59,
+   "pct": 10.58
   },
   {
-   "symbol": "MU",
-   "name": "Micron Technology",
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
    "sector": "Information Technology",
-   "close": 646.95,
-   "pct": 7.6
-  },
-  {
-   "symbol": "GNRC",
-   "name": "Generac",
-   "sector": "Industrials",
-   "close": 219.17,
-   "pct": 7.44
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "sector": "Information Technology",
-   "close": 140.54,
-   "pct": 7.34
+   "close": 403.96,
+   "pct": 10.14
   },
   {
    "symbol": "WDC",
    "name": "Western Digital",
    "sector": "Information Technology",
-   "close": 292.11,
-   "pct": 7.22
+   "close": 321.63,
+   "pct": 10.11
   },
   {
-   "symbol": "P",
-   "name": "Everpure",
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
    "sector": "Information Technology",
-   "close": 101.46,
-   "pct": 7.15
+   "close": 242.64,
+   "pct": 8.42
   },
   {
-   "symbol": "IP",
-   "name": "International Paper",
-   "sector": "Materials",
-   "close": 34.29,
-   "pct": 6.89
-  },
-  {
-   "symbol": "DELL",
-   "name": "Dell Technologies",
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
    "sector": "Information Technology",
-   "close": 316.96,
-   "pct": 6.7
+   "close": 235.24,
+   "pct": 8.31
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "close": 75.27,
+   "pct": 7.88
+  },
+  {
+   "symbol": "CIEN",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "close": 276.41,
+   "pct": 7.73
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Communication Services",
+   "close": 295.16,
+   "pct": 7.35
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "sector": "Communication Services",
+   "close": 291.78,
+   "pct": 7.1
   }
  ],
  "losers": [
   {
-   "symbol": "VRTX",
-   "name": "Vertex Pharmaceuticals",
-   "sector": "Health Care",
-   "close": 534.57,
-   "pct": -5.24
-  },
-  {
-   "symbol": "PODD",
-   "name": "Insulet Corporation",
-   "sector": "Health Care",
-   "close": 138.9,
-   "pct": -2.65
-  },
-  {
-   "symbol": "SJM",
-   "name": "J.M. Smucker Company (The)",
-   "sector": "Consumer Staples",
-   "close": 126.86,
-   "pct": -2.46
-  },
-  {
-   "symbol": "DLTR",
-   "name": "Dollar Tree",
-   "sector": "Consumer Staples",
-   "close": 148.53,
-   "pct": -2.42
-  },
-  {
-   "symbol": "GDDY",
-   "name": "GoDaddy",
-   "sector": "Information Technology",
-   "close": 103.07,
-   "pct": -1.97
-  },
-  {
-   "symbol": "EBAY",
-   "name": "eBay Inc.",
+   "symbol": "LULU",
+   "name": "Lululemon Athletica",
    "sector": "Consumer Discretionary",
-   "close": 113.33,
-   "pct": -1.91
+   "close": 101.06,
+   "pct": -6.43
   },
   {
-   "symbol": "WST",
-   "name": "West Pharmaceutical Services",
-   "sector": "Health Care",
-   "close": 366.17,
-   "pct": -1.82
+   "symbol": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "close": 38.77,
+   "pct": -5.78
   },
   {
-   "symbol": "TRGP",
-   "name": "Targa Resources",
-   "sector": "Energy",
-   "close": 280.55,
-   "pct": -1.74
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "close": 170.07,
+   "pct": -5.04
   },
   {
-   "symbol": "BAX",
-   "name": "Baxter International",
-   "sector": "Health Care",
-   "close": 26.79,
-   "pct": -1.72
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "close": 89.83,
+   "pct": -4.84
   },
   {
-   "symbol": "HRL",
-   "name": "Hormel Foods",
+   "symbol": "QCOM",
+   "name": "Qualcomm",
+   "sector": "Information Technology",
+   "close": 170.73,
+   "pct": -4.76
+  },
+  {
+   "symbol": "FISV",
+   "name": "Fiserv",
+   "sector": "Financials",
+   "close": 58.59,
+   "pct": -4.72
+  },
+  {
+   "symbol": "HPQ",
+   "name": "HP Inc.",
+   "sector": "Information Technology",
+   "close": 30.66,
+   "pct": -4.63
+  },
+  {
+   "symbol": "CSGP",
+   "name": "CoStar Group",
+   "sector": "Real Estate",
+   "close": 33.34,
+   "pct": -4.52
+  },
+  {
+   "symbol": "LEN",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "close": 82.28,
+   "pct": -4.43
+  },
+  {
+   "symbol": "KHC",
+   "name": "Kraft Heinz",
    "sector": "Consumer Staples",
-   "close": 22.72,
-   "pct": -1.6
+   "close": 25.35,
+   "pct": -4.3
   }
  ]
 }

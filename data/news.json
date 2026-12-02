@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02T05:43:16Z",
+ "updated": "2026-12-02T12:24:02Z",
  "news": {
   "NVDA": [
    {
-    "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-bytedance-shift-nvidia-052402523.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 05:24:02 +0000"
+    "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+    "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 12:09:14 +0000"
    },
    {
-    "title": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
-    "link": "https://finance.yahoo.com/markets/currencies/articles/stonex-stock-fx-trading-platforms-051705341.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 05:17:05 +0000"
+    "title": "Nvidia shares fall premarket as lawmakers accuse Huang of \"willful blindness\"",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-premarket-lawmakers-120122048.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 12:01:22 +0000"
    },
    {
-    "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
-    "link": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 05:07:01 +0000"
+    "title": "Nvidia stock faces fresh China worries -- Why the biggest buyers are looking elsewhere",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-fresh-china-120024799.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 12:00:24 +0000"
    }
   ],
   "AMD": [
@@ -25,14 +25,14 @@
     "pubDate": "Tue, 01 Dec 2026 22:22:50 +0000"
    },
    {
-    "title": "AMD Warns Memory Crunch Will Hit PC Sales In 2027 \u2014 Sees \u2018Insatiable Demand\u2019 For Computing Power",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amd-memory-crunch-hit-pc-sales-2027-insatiable-demand-computing-power/cN5TdqWR9YK?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 04:00:22 +0000"
+    "title": "AMD makes a major move in its battle with Nvidia",
+    "link": "https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 11:23:14 +0000"
    },
    {
-    "title": "AMD\u2019s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
-    "link": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 00:16:47 +0000"
+    "title": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
+    "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 10:01:11 +0000"
    }
   ],
   "AVGO": [
@@ -47,17 +47,12 @@
     "pubDate": "Tue, 01 Dec 2026 20:23:46 +0000"
    },
    {
-    "title": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 00:17:21 +0000"
+    "title": "Cathie Wood, George Soros and Another Famous Investor Own Broadcom. Here\u2019s Who Bought and Sold Recently",
+    "link": "https://www.tikr.com/blog/cathie-wood-george-soros-and-another-famous-investor-own-broadcom-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261202-c8j4f976&.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 09:45:35 +0000"
    }
   ],
   "TSM": [
-   {
-    "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-    "link": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
-    "pubDate": "Tue, 01 Dec 2026 17:06:11 +0000"
-   },
    {
     "title": "TSMC vs ASML: which chip stock offers better value",
     "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss",
@@ -67,60 +62,70 @@
     "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/01/asml-vs-taiwan-semiconductor-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
     "pubDate": "Tue, 01 Dec 2026 18:40:02 +0000"
+   },
+   {
+    "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+    "link": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
+    "pubDate": "Tue, 01 Dec 2026 17:06:11 +0000"
    }
   ],
   "INTC": [
    {
-    "title": "Intel\u2019s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan \u2014 Now It\u2019s Coming For Arm\u2019s Server Chip Designs",
-    "link": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 05:12:10 +0000"
+    "title": "Trump\u2019s Portfolio Traded Nvidia 44 Times This Year. A Government Stake Is \u201cProbably Not Too Late,\u201d He Says",
+    "link": "https://www.tikr.com/blog/trumps-portfolio-traded-nvidia-44-times-this-year-a-government-stake-is-probably-not-too-late-he-says?ref=yahoofinance&tlnk=yf-261202-4xc56fjp&.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 11:05:35 +0000"
    },
    {
-    "title": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
-    "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 00:14:06 +0000"
+    "title": "Hiltzik: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free",
+    "link": "https://finance.yahoo.com/economy/policy/articles/hiltzik-thuggish-white-house-feckless-110000198.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000"
    },
    {
-    "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
-    "link": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
-    "pubDate": "Tue, 01 Dec 2026 22:18:00 +0000"
+    "title": "Nvidia\u2019s Colette Kress Says CPU Demand Is \u201cFar Outstripping Supply.\u201d Good News for Intel and AMD",
+    "link": "https://www.tikr.com/blog/nvidias-colette-kress-says-cpu-demand-is-far-outstripping-supply-good-news-for-intel-and-amd?ref=yahoofinance&tlnk=yf-261202-9jm5rvqr&.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 08:37:22 +0000"
    }
   ],
   "MU": [
    {
-    "title": "MU, SNDK, SKHY Start December Hot \u2014 Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
-    "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 03:10:37 +0000"
+    "title": "GitLab Stock Rises 29% Because Its Earnings Report Had Something for Everyone",
+    "link": "https://finance.yahoo.com/m/4e1f3ea7-f69e-3659-b968-f709e4e957e4/gitlab-stock-rises-29%25.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 10:50:00 +0000"
    },
    {
-    "title": "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-gets-fair-011143214.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 01:11:43 +0000"
+    "title": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
+    "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 10:01:11 +0000"
    },
    {
-    "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
-    "link": "https://www.tikr.com/blog/nvidia-says-micron-will-put-over-250-billion-into-u-s-memory-manufacturing-that-competes-with-its-buyback?ref=yahoofinance&tlnk=yf-261201-vj5cp5jg&.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 00:40:49 +0000"
+    "title": "Should You Buy Micron Technology Stock Before Dec. 17? The Answer Is Complicated.",
+    "link": "https://www.fool.com/investing/2026/12/02/should-buy-micron-technology-stock-before-dec-17-answer-complicated/?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 09:36:02 +0000"
    }
   ],
   "SNDK": [
    {
-    "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-    "link": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
-    "pubDate": "Tue, 01 Dec 2026 17:13:34 +0000"
+    "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 06:48:00 +0000"
+   },
+   {
+    "title": "220% Upside for Sandisk? Rosenblatt Thinks So, and Here\u2019s How",
+    "link": "https://www.tikr.com/blog/220-upside-for-sandisk-rosenblatt-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261202-pm8pqhfg&.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 03:34:56 +0000"
    },
    {
     "title": "MU, SNDK, SKHY Start December Hot \u2014 Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
     "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh?.tsrc=rss",
     "pubDate": "Wed, 02 Dec 2026 03:10:37 +0000"
-   },
-   {
-    "title": "The Best 3 Tech Stocks to Buy for 2027",
-    "link": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
-    "pubDate": "Tue, 01 Dec 2026 21:57:01 +0000"
    }
   ],
   "WDC": [
+   {
+    "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
+    "pubDate": "Wed, 02 Dec 2026 06:48:00 +0000"
+   },
    {
     "title": "Can Western Digital Stock Hit $480?",
     "link": "https://www.trefis.com/stock/wdc/articles/630069/can-western-digital-stock-hit-480/2026-12-01?.tsrc=rss",
@@ -130,11 +135,6 @@
     "title": "Can Favorable HDD Pricing Anchor WDC's Earnings Growth in FY2027?",
     "link": "https://finance.yahoo.com/markets/stocks/articles/favorable-hdd-pricing-anchor-wdcs-123400308.html?.tsrc=rss",
     "pubDate": "Tue, 01 Dec 2026 12:34:00 +0000"
-   },
-   {
-    "title": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html?.tsrc=rss",
-    "pubDate": "Mon, 30 Nov 2026 18:19:44 +0000"
    }
   ],
   "STX": [

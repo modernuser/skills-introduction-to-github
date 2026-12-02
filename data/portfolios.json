@@ -54,7 +54,7 @@
      "name": "SanDisk",
      "shares": 0.705799,
      "start_close": 1288.03,
-     "last_close": 93.87
+     "last_close": 94.395
     },
     {
      "symbol": "WDC",
@@ -85,7 +85,7 @@
      "last_close": 45.67
     }
    ],
-   "value": 6537.09,
+   "value": 6537.46,
    "return_pct": -34.63,
    "alpha_pp": -32.17
   },

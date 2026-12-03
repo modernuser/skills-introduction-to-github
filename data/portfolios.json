@@ -12,82 +12,82 @@
      "name": "NVIDIA",
      "shares": 4.399395,
      "start_close": 206.64,
-     "last_close": 151.72
+     "last_close": 150.425
     },
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices",
      "shares": 1.875807,
      "start_close": 484.64,
-     "last_close": 457.75
+     "last_close": 489.49
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom",
      "shares": 2.31775,
      "start_close": 392.23,
-     "last_close": 340.36
+     "last_close": 344.17
     },
     {
      "symbol": "TSM",
      "name": "TSMC",
      "shares": 2.238534,
      "start_close": 406.11,
-     "last_close": 370.61
+     "last_close": 379.05
     },
     {
      "symbol": "INTC",
      "name": "Intel",
      "shares": 9.99001,
      "start_close": 91.0,
-     "last_close": 60.5
+     "last_close": 62.9773
     },
     {
      "symbol": "MU",
      "name": "Micron Technology",
      "shares": 1.09595,
      "start_close": 829.5,
-     "last_close": 719.51
+     "last_close": 772.24
     },
     {
      "symbol": "SNDK",
      "name": "SanDisk",
      "shares": 0.705799,
      "start_close": 1288.03,
-     "last_close": 94.395
+     "last_close": 100.61
     },
     {
      "symbol": "WDC",
      "name": "Western Digital",
      "shares": 1.72431,
      "start_close": 527.22,
-     "last_close": 323.2
+     "last_close": 338.7
     },
     {
      "symbol": "STX",
      "name": "Seagate Technology",
      "shares": 1.093893,
      "start_close": 831.06,
-     "last_close": 577.38
+     "last_close": 595.655
     },
     {
      "symbol": "SOXX",
      "name": "iShares Semiconductor ETF",
      "shares": 1.790677,
      "start_close": 507.68,
-     "last_close": 141.16
+     "last_close": 147.3
     },
     {
      "symbol": "SOXL",
      "name": "Direxion Semi Bull 3X",
      "shares": 7.789315,
      "start_close": 116.71,
-     "last_close": 42.1
+     "last_close": 47.62
     }
    ],
-   "value": 6373.78,
-   "return_pct": -36.26,
-   "alpha_pp": -33.78
+   "value": 6642.98,
+   "return_pct": -33.57,
+   "alpha_pp": -31.1
   },
   "dartboard": {
    "label": "Dartboard (random)",
@@ -172,7 +172,7 @@
    ],
    "value": 10578.53,
    "return_pct": 5.79,
-   "alpha_pp": 8.27
+   "alpha_pp": 8.26
   },
   "spy": {
    "label": "Just buy SPY",
@@ -182,11 +182,11 @@
      "name": "SPY",
      "shares": 13.198358,
      "start_close": 757.67,
-     "last_close": 738.86
+     "last_close": 738.96
     }
    ],
-   "value": 9751.74,
-   "return_pct": -2.48,
+   "value": 9753.06,
+   "return_pct": -2.47,
    "alpha_pp": 0.0
   },
   "trend": {
@@ -268,7 +268,7 @@
    ],
    "value": 9038.13,
    "return_pct": -9.62,
-   "alpha_pp": -5.42
+   "alpha_pp": -5.43
   }
  },
  "history": [
@@ -1383,7 +1383,14 @@
    "dartboard": 5.79,
    "spy": -2.48,
    "trend": -9.62
+  },
+  {
+   "date": "2026-12-03",
+   "owner": -33.57,
+   "dartboard": 5.79,
+   "spy": -2.47,
+   "trend": -9.62
   }
  ],
- "asof": "2026-12-02"
+ "asof": "2026-12-03"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:33:48Z",
+ "updated": "2026-12-03T10:10:32Z",
  "significant_pct": 3.0,
  "quotes": [
   {
@@ -275,14 +275,22 @@
   {
    "symbol": "SNDK",
    "name": "SanDisk",
-   "date": "2026-12-02",
-   "close": 90.07,
-   "d1": -4.05,
-   "w1": 15.55,
-   "m1": -32.98,
-   "significant": true,
+   "date": "2026-11-19",
+   "close": 94.395,
+   "d1": -2.71,
+   "w1": -19.45,
+   "m1": -45.21,
+   "significant": false,
    "source": "yahoo-fallback",
    "recent": [
+    197.7275,
+    185.9162,
+    185.2912,
+    175.4175,
+    174.3537,
+    162.4125,
+    171.39,
+    170.6725,
     172.2775,
     157.6163,
     154.7538,
@@ -304,15 +312,7 @@
     101.1387,
     99.655,
     97.0275,
-    94.395,
-    79.24,
-    87.71,
-    77.95,
-    73.61,
-    85.36,
-    89.83,
-    93.87,
-    90.07
+    94.395
    ],
    "hi52": 291.875,
    "lo52": 24.2975
@@ -836,9 +836,10 @@
  ],
  "errors": [],
  "primary_source_failures": [
-  "NVDA: stooq URLError: <urlopen error timed out>",
-  "AMD: stooq URLError: <urlopen error timed out>",
-  "AVGO: stooq URLError: <urlopen error timed out>"
+  "NVDA: stooq HTML instead of CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>This site requires JavaScript to verify y'",
+  "AMD: stooq HTML instead of CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>This site requires JavaScript to verify y'",
+  "AVGO: stooq HTML instead of CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>This site requires JavaScript to verify y'",
+  "stooq gave 3 empty replies in a row; skipping it for the rest of this run"
  ],
  "fallback_count": 35,
  "ranges_present": 13,

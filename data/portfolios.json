@@ -54,7 +54,7 @@
      "name": "SanDisk",
      "shares": 0.705799,
      "start_close": 1288.03,
-     "last_close": 94.395
+     "last_close": 101.12
     },
     {
      "symbol": "WDC",
@@ -85,9 +85,9 @@
      "last_close": 47.62
     }
    ],
-   "value": 6592.03,
-   "return_pct": -34.08,
-   "alpha_pp": -31.64
+   "value": 6596.77,
+   "return_pct": -34.03,
+   "alpha_pp": -31.59
   },
   "dartboard": {
    "label": "Dartboard (random)",
@@ -1386,7 +1386,7 @@
   },
   {
    "date": "2026-12-03",
-   "owner": -34.08,
+   "owner": -34.03,
    "dartboard": 5.41,
    "spy": -2.44,
    "trend": -7.87

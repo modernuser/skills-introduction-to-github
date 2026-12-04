@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-04T10:41:00Z",
+ "updated": "2026-12-04T13:32:09Z",
  "news": {
   "NVDA": [
    {
-    "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-    "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:25:34 +0000"
+    "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+    "link": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:28:09 +0000"
    },
    {
-    "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-    "link": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:17:01 +0000"
+    "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+    "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:29:10 +0000"
    },
    {
-    "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
-    "link": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:10:02 +0000"
+    "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks",
+    "link": "https://www.fool.com/investing/2026/12/04/bill-ackman-has-38-of-his-new-5-billion-portfolio-in-3-stocks/?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:20:02 +0000"
    }
   ],
   "AMD": [
    {
-    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:11:23 +0000"
+    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:25:16 +0000"
+   },
+   {
+    "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+    "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 10:42:10 +0000"
    },
    {
     "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
     "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 06:10:13 +0000"
-   },
-   {
-    "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 19:08:25 +0000"
    }
   ],
   "AVGO": [
    {
-    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:11:23 +0000"
+    "title": "Is Broadcom's Cash Keeping Up With Record Sales?",
+    "link": "https://www.trefis.com/stock/avgo/articles/631375/is-broadcom-s-cash-keeping-up-with-record-sales/2026-12-04?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 12:42:22 +0000"
    },
    {
     "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
@@ -54,6 +54,11 @@
   ],
   "TSM": [
    {
+    "title": "Here's how TSMC's expansion is going in north Phoenix",
+    "link": "https://www.azcentral.com/videos/money/business/tech/2026/12/04/update-taiwan-semiconductor-manufacturing-company-expansion-phoenix/93060202007/?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 12:02:29 +0000"
+   },
+   {
     "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
     "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 09:35:07 +0000"
@@ -62,62 +67,57 @@
     "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 07:46:00 +0000"
-   },
-   {
-    "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 \u2014 Analyst Sees TSMC Moment In Memory\u2019s Next Downturn",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 07:31:42 +0000"
    }
   ],
   "INTC": [
    {
+    "title": "Does Intel's Server Boom Outweigh Its PC Slump?",
+    "link": "https://www.trefis.com/stock/intc/articles/631348/does-intel-s-server-boom-outweigh-its-pc-slump/2026-12-04?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:47:23 +0000"
+   },
+   {
+    "title": "Intel CFO reveals a surprising development in its chipmaking business",
+    "link": "https://finance.yahoo.com/technology/articles/intel-cfo-reveals-surprising-development-111832693.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:18:32 +0000"
+   },
+   {
     "title": "3 AI Stocks With Revenue Growth Over 14%",
     "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 05:18:40 +0000"
-   },
-   {
-    "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:14:05 +0000"
-   },
-   {
-    "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-    "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 16:05:59 +0000"
    }
   ],
   "MU": [
    {
-    "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-    "link": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:17:01 +0000"
+    "title": "Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market.",
+    "link": "https://finance.yahoo.com/m/57c57e56-b045-3926-8b35-e2b385ca0db0/micron-stock-falls.-a-new.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:16:00 +0000"
    },
    {
-    "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
-    "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:11:54 +0000"
+    "title": "Should You Buy Micron Stock Before Dec. 17?",
+    "link": "https://www.fool.com/investing/2026/12/04/should-you-buy-micron-stock-before-dec-17/?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 12:20:02 +0000"
    },
    {
-    "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
-    "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 10:05:26 +0000"
+    "title": "Micron Stock Gets Stunning Upgrade at Goldman Sachs",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-gets-stunning-upgrade-120216717.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 12:02:16 +0000"
    }
   ],
   "SNDK": [
    {
+    "title": "Sandisk\u2019s CEO Calls Entering NAND \u201cRelatively Impossible.\u201d That\u2019s His Answer to Cracking Spot Prices",
+    "link": "https://www.tikr.com/blog/sandisks-ceo-calls-entering-nand-relatively-impossible-thats-his-answer-to-cracking-spot-prices?ref=yahoofinance&tlnk=yf-261204-6p95g2gr&.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 12:16:23 +0000"
+   },
+   {
+    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:25:16 +0000"
+   },
+   {
     "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
     "link": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 21:57:02 +0000"
-   },
-   {
-    "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-    "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:11:29 +0000"
-   },
-   {
-    "title": "Billionaire Ray Dalio\u2019s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-    "link": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 19:33:25 +0000"
    }
   ],
   "WDC": [
@@ -139,6 +139,11 @@
   ],
   "STX": [
    {
+    "title": "What Are Seagate Investors Betting On?",
+    "link": "https://www.trefis.com/stock/stx/articles/631298/what-are-seagate-investors-betting-on/2026-12-04?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:32:13 +0000"
+   },
+   {
     "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand",
     "link": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 04:22:09 +0000"
@@ -147,11 +152,6 @@
     "title": "Seagate Soars 23% in a Week on Morgan Stanley\u2019s Buy List. It\u2019s Still Nearly Half Off Its High",
     "link": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp&.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 22:36:40 +0000"
-   },
-   {
-    "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 13:59:16 +0000"
    }
   ],
   "SOXX": [
@@ -190,6 +190,11 @@
   ],
   "QQQ": [
    {
+    "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
+    "link": "https://www.trefis.com/stock/qqq/articles/631284/qqq-s-quick-recoveries-hide-one-16-year-wait/2026-12-04?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:17:29 +0000"
+   },
+   {
     "title": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
     "link": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 04:17:02 +0000"
@@ -198,19 +203,9 @@
     "title": "QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
     "link": "https://www.fool.com/investing/2026/12/03/qqq-vs-spmo-two-different-ways-bet-big-on-tech-right-now/?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 19:51:40 +0000"
-   },
-   {
-    "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 18:14:19 +0000"
    }
   ],
   "SPY": [
-   {
-    "title": "Why Selling SPY For VOO Rarely Pays Off",
-    "link": "https://www.trefis.com/stock/spy/articles/630623/own-spy-with-a-big-gain-don-t-switch-to-voo/2026-12-02?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 17:22:11 +0000"
-   },
    {
     "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
     "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
@@ -220,6 +215,11 @@
     "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
     "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 14:04:53 +0000"
+   },
+   {
+    "title": "Buy Gold Now? What $1 Million In GLD Became",
+    "link": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 11:04:57 +0000"
    }
   ]
  },

@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T21:03:59Z",
+ "updated": "2026-12-04T01:03:02Z",
  "news": {
   "NVDA": [
    {
-    "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-    "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:53:44 +0000"
+    "title": "Nvidia admits its chips reach China: What that costs shareholders",
+    "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 22:13:02 +0000"
    },
    {
-    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:11:23 +0000"
+    "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+    "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 00:49:03 +0000"
    },
    {
-    "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:53:46 +0000"
+    "title": "4 Monthly Dividend Stocks to Buy That Yield 5% to 10%",
+    "link": "https://www.fool.com/investing/2026/12/03/4-monthly-dividend-stocks-to-buy-that-yield-5-to-10/?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 00:35:02 +0000"
    }
   ],
   "AMD": [
@@ -42,14 +42,14 @@
     "pubDate": "Thu, 03 Dec 2026 20:11:23 +0000"
    },
    {
-    "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 18:12:17 +0000"
+    "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 22:10:33 +0000"
    },
    {
-    "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
-    "link": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r&.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 16:20:37 +0000"
+    "title": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 21:42:00 +0000"
    }
   ],
   "TSM": [
@@ -88,22 +88,27 @@
   ],
   "MU": [
    {
-    "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-    "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 20:11:29 +0000"
+    "title": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 23:17:00 +0000"
    },
    {
-    "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
-    "link": "https://finance.yahoo.com/m/44de706f-5b1c-32da-9039-e514180d75b8/micron-stock-gets-an-upgrade.html?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 19:06:00 +0000"
+    "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+    "link": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 23:08:22 +0000"
    },
    {
-    "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
-    "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c&.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 18:37:42 +0000"
+    "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+    "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 21:36:33 +0000"
    }
   ],
   "SNDK": [
+   {
+    "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
+    "link": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 21:57:02 +0000"
+   },
    {
     "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
     "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss",
@@ -113,14 +118,14 @@
     "title": "Billionaire Ray Dalio\u2019s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
     "link": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 19:33:25 +0000"
-   },
-   {
-    "title": "SanDisk\u2019s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-    "link": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 17:45:19 +0000"
    }
   ],
   "WDC": [
+   {
+    "title": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+    "link": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-discusses-supply-deals-through-2031-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 23:13:30 +0000"
+   },
    {
     "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
@@ -130,14 +135,14 @@
     "title": "Western Digital (WDC) Upgraded to Strong Buy: Here's What You Should Know",
     "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-upgraded-strong-160004978.html?.tsrc=rss",
     "pubDate": "Wed, 02 Dec 2026 16:00:04 +0000"
-   },
-   {
-    "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 06:48:00 +0000"
    }
   ],
   "STX": [
+   {
+    "title": "Seagate Soars 23% in a Week on Morgan Stanley\u2019s Buy List. It\u2019s Still Nearly Half Off Its High",
+    "link": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp&.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 22:36:40 +0000"
+   },
    {
     "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
@@ -147,11 +152,6 @@
     "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 13:45:00 +0000"
-   },
-   {
-    "title": "Seagate's CEO Says Earnings Hit A Record. True?",
-    "link": "https://www.trefis.com/stock/stx/articles/631002/seagate-s-ceo-says-earnings-hit-a-record-true/2026-12-03?.tsrc=rss",
-    "pubDate": "Thu, 03 Dec 2026 12:33:45 +0000"
    }
   ],
   "SOXX": [
@@ -212,14 +212,14 @@
     "pubDate": "Wed, 02 Dec 2026 17:22:11 +0000"
    },
    {
+    "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+    "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
+    "pubDate": "Thu, 03 Dec 2026 22:23:39 +0000"
+   },
+   {
     "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
     "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html?.tsrc=rss",
     "pubDate": "Thu, 03 Dec 2026 14:04:53 +0000"
-   },
-   {
-    "title": "Elon Musk Is Putting SpaceX Shares Into Kids\u2019 Trump Accounts, and Parents Are Rushing to Claim Them. Here\u2019s What a Trump Account Could Be Worth When Today\u2019s Newborn Turns 65",
-    "link": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
-    "pubDate": "Wed, 02 Dec 2026 16:24:14 +0000"
    }
   ]
  },

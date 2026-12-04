@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-04T10:41:07Z",
+ "generated": "2026-12-04T11:08:09Z",
  "market": {
   "session": "pre",
   "label": "Pre-market",
-  "now_et": "2026-12-04 05:41 EST",
+  "now_et": "2026-12-04 06:08 EST",
   "next": "regular open",
   "next_at_et": "2026-12-04 09:30 EST",
-  "minutes_to_next": 228,
+  "minutes_to_next": 201,
   "last_close_et": "2026-12-03 16:00 EST",
   "max_expected_age_hours": 20
  },
- "duration_ms": 12,
+ "duration_ms": 13,
  "source_errors": [],
  "primary_source_failures_count": 35,
  "week52_ranges": {
@@ -59,13 +59,13 @@
   "sector_depth": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-03T21:38:01Z",
+   "updated": "2026-12-04T11:07:54Z",
    "records": 110
   },
   "factor_lab": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-03T21:38:17Z",
+   "updated": "2026-12-04T11:08:09Z",
    "records": 0
   },
   "trend_quality": {
@@ -77,13 +77,13 @@
   "kpi_panel": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-03T21:38:01Z",
+   "updated": "2026-12-04T11:07:54Z",
    "records": 0
   },
   "gage_rr": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-03T21:38:01Z",
+   "updated": "2026-12-04T11:07:54Z",
    "records": 0
   }
  },

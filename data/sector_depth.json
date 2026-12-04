@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-03T21:38:01Z",
+ "generated": "2026-12-04T11:07:54Z",
  "method": "annualised stdev of the last 30 daily returns",
  "note": "Volatility measures how violently these prices have already moved, in both directions. Risk measure, not a forecast and not a recommendation.",
  "window_sessions": 30,
  "per_sector": 10,
- "coverage": 500,
+ "coverage": 499,
  "sectors": {
   "Communication Services": [
    {
@@ -438,7 +438,7 @@
     "name": "Idexx Laboratories",
     "vol_30d": 70.84,
     "sessions": 30,
-    "last_close": 712.045,
+    "last_close": 712.05,
     "as_of": "2026-12-03"
    },
    {
@@ -582,14 +582,6 @@
   ],
   "Information Technology": [
    {
-    "symbol": "SNDK",
-    "name": "Sandisk",
-    "vol_30d": 141.73,
-    "sessions": 30,
-    "last_close": 101.12,
-    "as_of": "2026-12-03"
-   },
-   {
     "symbol": "LITE",
     "name": "Lumentum",
     "vol_30d": 140.45,
@@ -659,6 +651,14 @@
     "vol_30d": 114.0,
     "sessions": 30,
     "last_close": 150.57,
+    "as_of": "2026-12-03"
+   },
+   {
+    "symbol": "FLEX",
+    "name": "Flex Ltd.",
+    "vol_30d": 112.33,
+    "sessions": 30,
+    "last_close": 80.14,
     "as_of": "2026-12-03"
    }
   ],

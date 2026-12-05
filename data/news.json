@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-05T02:56:11Z",
+ "updated": "2026-12-05T07:40:46Z",
  "news": {
   "NVDA": [
    {
-    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-    "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-    "pubDate": "Sat, 05 Dec 2026 02:27:47 +0000"
+    "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-071442403.html?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 07:14:42 +0000"
    },
    {
-    "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-    "link": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
-    "pubDate": "Sat, 05 Dec 2026 02:15:17 +0000"
+    "title": "3 Australian Undervalued Tech Stocks For December 2026",
+    "link": "https://finance.yahoo.com/technology/articles/3-australian-undervalued-tech-stocks-071310628.html?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 07:13:10 +0000"
    },
    {
-    "title": "The $25,000 Social Security Income Limit That Could Cost You",
-    "link": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
-    "pubDate": "Sat, 05 Dec 2026 01:49:02 +0000"
+    "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+    "link": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 06:55:02 +0000"
    }
   ],
   "AMD": [
@@ -30,12 +30,17 @@
     "pubDate": "Fri, 04 Dec 2026 22:17:46 +0000"
    },
    {
-    "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
-    "link": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 20:53:02 +0000"
+    "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+    "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 20:56:57 +0000"
    }
   ],
   "AVGO": [
+   {
+    "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+    "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 04:01:02 +0000"
+   },
    {
     "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-broadcom-inc-avgo-214503218.html?.tsrc=rss",
@@ -45,14 +50,14 @@
     "title": "Why Broadcom Is Morgan Stanley\u2019s New Top AI Chip Stock",
     "link": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 20:47:07 +0000"
-   },
-   {
-    "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 20:14:44 +0000"
    }
   ],
   "TSM": [
+   {
+    "title": "Trump Admin Reportedly Insists TSMC\u2019s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
+    "link": "https://stocktwits.com/news-articles/markets/equity/trump-insists-tsmc-arizona-investment-365b-despite-denial/cN5JvkHR9sr?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 07:22:22 +0000"
+   },
    {
     "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy.",
     "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/?.tsrc=rss",
@@ -62,11 +67,6 @@
     "title": "3 Stocks Retail Investors Are Watching As TSMC Expands Its Arizona Chip Buildout",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-001542364.html?.tsrc=rss",
     "pubDate": "Sat, 05 Dec 2026 00:15:42 +0000"
-   },
-   {
-    "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
-    "link": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-riding-tsmc-221139247.html?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 22:11:39 +0000"
    }
   ],
   "INTC": [
@@ -105,6 +105,11 @@
   ],
   "SNDK": [
    {
+    "title": "Why Is Sandisk (SNDK) Drawing Investor Attention After The Cybersecurity Warnings?",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-drawing-investor-041539180.html?.tsrc=rss",
+    "pubDate": "Sat, 05 Dec 2026 04:15:39 +0000"
+   },
+   {
     "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 22:26:23 +0000"
@@ -113,11 +118,6 @@
     "title": "This Is the Year's Top Stock -- and It's Not Even Close",
     "link": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 21:17:17 +0000"
-   },
-   {
-    "title": "Does SanDisk Stock's Big Year Change Anything?",
-    "link": "https://www.trefis.com/stock/sndk/articles/631364/does-sandisk-stock-s-big-year-change-anything/2026-12-04?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 20:07:34 +0000"
    }
   ],
   "WDC": [
@@ -190,11 +190,6 @@
   ],
   "QQQ": [
    {
-    "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
-    "link": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html?.tsrc=rss",
-    "pubDate": "Fri, 04 Dec 2026 13:54:13 +0000"
-   },
-   {
     "title": "Exchange-Traded Funds, US Equities Lower After Midday",
     "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 18:13:48 +0000"
@@ -203,6 +198,11 @@
     "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
     "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
     "pubDate": "Fri, 04 Dec 2026 14:09:31 +0000"
+   },
+   {
+    "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
+    "link": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html?.tsrc=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:54:13 +0000"
    }
   ],
   "SPY": [

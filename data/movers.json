@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-04T01:03:08Z",
- "coverage": 501,
+ "updated": "2026-12-05T07:40:53Z",
+ "coverage": 500,
  "gainers": [
-  {
-   "symbol": "BIIB",
-   "name": "Biogen",
-   "sector": "Health Care",
-   "close": 308.25,
-   "pct": 19.48
-  },
-  {
-   "symbol": "FFIV",
-   "name": "F5, Inc.",
-   "sector": "Information Technology",
-   "close": 391.9,
-   "pct": 17.55
-  },
-  {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
-   "sector": "Information Technology",
-   "close": 271.62,
-   "pct": 16.93
-  },
-  {
-   "symbol": "PANW",
-   "name": "Palo Alto Networks",
-   "sector": "Information Technology",
-   "close": 461.91,
-   "pct": 15.14
-  },
   {
    "symbol": "FTNT",
    "name": "Fortinet",
    "sector": "Information Technology",
-   "close": 164.58,
-   "pct": 13.19
-  },
-  {
-   "symbol": "SNDK",
-   "name": "Sandisk",
-   "sector": "Information Technology",
-   "close": 101.12,
-   "pct": 12.63
-  },
-  {
-   "symbol": "IBM",
-   "name": "IBM",
-   "sector": "Information Technology",
-   "close": 274.67,
-   "pct": 9.14
-  },
-  {
-   "symbol": "OKTA",
-   "name": "Okta, Inc.",
-   "sector": "Information Technology",
-   "close": 232.17,
-   "pct": 8.62
-  },
-  {
-   "symbol": "P",
-   "name": "Everpure",
-   "sector": "Information Technology",
-   "close": 119.32,
-   "pct": 7.59
+   "close": 178.25,
+   "pct": 8.31
   },
   {
    "symbol": "AKAM",
    "name": "Akamai Technologies",
    "sector": "Information Technology",
-   "close": 101.44,
-   "pct": 7.47
-  }
- ],
- "losers": [
+   "close": 108.82,
+   "pct": 7.28
+  },
   {
-   "symbol": "DXCM",
-   "name": "Dexcom",
+   "symbol": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "close": 673.89,
+   "pct": 5.88
+  },
+  {
+   "symbol": "F",
+   "name": "Ford Motor Company",
+   "sector": "Consumer Discretionary",
+   "close": 11.98,
+   "pct": 5.83
+  },
+  {
+   "symbol": "COO",
+   "name": "Cooper Companies (The)",
    "sector": "Health Care",
-   "close": 71.54,
-   "pct": -16.39
+   "close": 61.06,
+   "pct": 5.68
+  },
+  {
+   "symbol": "SBAC",
+   "name": "SBA Communications",
+   "sector": "Real Estate",
+   "close": 181.7,
+   "pct": 4.58
+  },
+  {
+   "symbol": "NUE",
+   "name": "Nucor",
+   "sector": "Materials",
+   "close": 274.16,
+   "pct": 4.28
   },
   {
    "symbol": "HRL",
    "name": "Hormel Foods",
    "sector": "Consumer Staples",
-   "close": 19.51,
-   "pct": -11.52
+   "close": 20.3,
+   "pct": 4.05
   },
   {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "sector": "Financials",
-   "close": 97.38,
-   "pct": -10.78
+   "symbol": "KR",
+   "name": "Kroger",
+   "sector": "Consumer Staples",
+   "close": 70.3,
+   "pct": 3.76
   },
   {
-   "symbol": "CPRT",
-   "name": "Copart",
-   "sector": "Industrials",
-   "close": 27.77,
-   "pct": -7.51
-  },
+   "symbol": "CCI",
+   "name": "Crown Castle",
+   "sector": "Real Estate",
+   "close": 85.9,
+   "pct": 3.74
+  }
+ ],
+ "losers": [
   {
-   "symbol": "ADSK",
-   "name": "Autodesk",
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
    "sector": "Information Technology",
-   "close": 237.1,
-   "pct": -6.56
+   "close": 244.3,
+   "pct": -9.53
   },
   {
-   "symbol": "APA",
-   "name": "APA Corporation",
-   "sector": "Energy",
-   "close": 45.2,
-   "pct": -6.35
-  },
-  {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "sector": "Communication Services",
-   "close": 400.83,
-   "pct": -5.61
-  },
-  {
-   "symbol": "CRM",
-   "name": "Salesforce",
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
    "sector": "Information Technology",
-   "close": 182.88,
-   "pct": -5.5
+   "close": 97.52,
+   "pct": -9.44
   },
   {
-   "symbol": "GDDY",
-   "name": "GoDaddy",
+   "symbol": "MPWR",
+   "name": "Monolithic Power Systems",
    "sector": "Information Technology",
-   "close": 98.15,
-   "pct": -5.45
+   "close": 1339.74,
+   "pct": -8.12
   },
   {
-   "symbol": "TTWO",
-   "name": "Take-Two Interactive",
-   "sector": "Communication Services",
-   "close": 229.2,
-   "pct": -5.19
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector": "Information Technology",
+   "close": 451.14,
+   "pct": -8.01
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "close": 317.18,
+   "pct": -7.82
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "close": 138.81,
+   "pct": -7.81
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "close": 73.98,
+   "pct": -7.69
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "close": 235.6,
+   "pct": -7.58
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "sector": "Information Technology",
+   "close": 58.51,
+   "pct": -7.22
+  },
+  {
+   "symbol": "ON",
+   "name": "ON Semiconductor",
+   "sector": "Information Technology",
+   "close": 66.39,
+   "pct": -7.21
   }
  ]
 }

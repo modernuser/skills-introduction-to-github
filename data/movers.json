@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-05T07:40:53Z",
- "coverage": 500,
+ "updated": "2026-12-08T10:54:06Z",
+ "coverage": 499,
  "gainers": [
   {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "sector": "Information Technology",
-   "close": 178.25,
-   "pct": 8.31
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "close": 98.55,
+   "pct": 7.92
   },
   {
-   "symbol": "AKAM",
-   "name": "Akamai Technologies",
-   "sector": "Information Technology",
-   "close": 108.82,
-   "pct": 7.28
+   "symbol": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "close": 160.02,
+   "pct": 6.47
   },
   {
-   "symbol": "ULTA",
-   "name": "Ulta Beauty",
+   "symbol": "DASH",
+   "name": "DoorDash",
    "sector": "Consumer Discretionary",
-   "close": 673.89,
-   "pct": 5.88
+   "close": 180.59,
+   "pct": 5.37
   },
   {
-   "symbol": "F",
-   "name": "Ford Motor Company",
-   "sector": "Consumer Discretionary",
-   "close": 11.98,
-   "pct": 5.83
-  },
-  {
-   "symbol": "COO",
-   "name": "Cooper Companies (The)",
+   "symbol": "DXCM",
+   "name": "Dexcom",
    "sector": "Health Care",
-   "close": 61.06,
-   "pct": 5.68
+   "close": 76.23,
+   "pct": 5.12
   },
   {
-   "symbol": "SBAC",
-   "name": "SBA Communications",
-   "sector": "Real Estate",
-   "close": 181.7,
-   "pct": 4.58
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "close": 650.6,
+   "pct": 3.98
   },
   {
-   "symbol": "NUE",
-   "name": "Nucor",
-   "sector": "Materials",
-   "close": 274.16,
-   "pct": 4.28
+   "symbol": "AXON",
+   "name": "Axon Enterprise",
+   "sector": "Industrials",
+   "close": 380.47,
+   "pct": 3.63
   },
   {
-   "symbol": "HRL",
-   "name": "Hormel Foods",
-   "sector": "Consumer Staples",
-   "close": 20.3,
-   "pct": 4.05
+   "symbol": "BR",
+   "name": "Broadridge Financial Solutions",
+   "sector": "Industrials",
+   "close": 186.75,
+   "pct": 3.39
   },
   {
-   "symbol": "KR",
-   "name": "Kroger",
-   "sector": "Consumer Staples",
-   "close": 70.3,
-   "pct": 3.76
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector": "Financials",
+   "close": 383.52,
+   "pct": 3.31
   },
   {
-   "symbol": "CCI",
-   "name": "Crown Castle",
-   "sector": "Real Estate",
-   "close": 85.9,
-   "pct": 3.74
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "sector": "Communication Services",
+   "close": 25.16,
+   "pct": 2.9
+  },
+  {
+   "symbol": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "close": 3237.0601,
+   "pct": 2.89
   }
  ],
  "losers": [
   {
-   "symbol": "COHR",
-   "name": "Coherent Corp.",
+   "symbol": "SNDK",
+   "name": "Sandisk",
    "sector": "Information Technology",
-   "close": 244.3,
-   "pct": -9.53
+   "close": 90.83,
+   "pct": -11.35
   },
   {
-   "symbol": "ORCL",
-   "name": "Oracle Corporation",
-   "sector": "Information Technology",
-   "close": 97.52,
-   "pct": -9.44
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "close": 368.12,
+   "pct": -10.36
   },
   {
-   "symbol": "MPWR",
-   "name": "Monolithic Power Systems",
-   "sector": "Information Technology",
-   "close": 1339.74,
-   "pct": -8.12
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "close": 195.27,
+   "pct": -9.39
   },
   {
-   "symbol": "AMD",
-   "name": "Advanced Micro Devices",
-   "sector": "Information Technology",
-   "close": 451.14,
-   "pct": -8.01
+   "symbol": "VRT",
+   "name": "Vertiv",
+   "sector": "Industrials",
+   "close": 174.77,
+   "pct": -8.76
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
    "sector": "Information Technology",
-   "close": 317.18,
-   "pct": -7.82
+   "close": 208.74,
+   "pct": -8.61
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
    "sector": "Information Technology",
-   "close": 138.81,
-   "pct": -7.81
+   "close": 245.47,
+   "pct": -8.17
   },
   {
-   "symbol": "FLEX",
-   "name": "Flex Ltd.",
-   "sector": "Information Technology",
-   "close": 73.98,
-   "pct": -7.69
+   "symbol": "TSCO",
+   "name": "Tractor Supply",
+   "sector": "Consumer Discretionary",
+   "close": 34.79,
+   "pct": -6.95
   },
   {
-   "symbol": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "close": 235.6,
-   "pct": -7.58
+   "symbol": "GEV",
+   "name": "GE Vernova",
+   "sector": "Industrials",
+   "close": 731.42,
+   "pct": -6.85
   },
   {
-   "symbol": "INTC",
-   "name": "Intel",
+   "symbol": "MU",
+   "name": "Micron Technology",
    "sector": "Information Technology",
-   "close": 58.51,
-   "pct": -7.22
+   "close": 678.12,
+   "pct": -6.73
   },
   {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
+   "symbol": "DDOG",
+   "name": "Datadog",
    "sector": "Information Technology",
-   "close": 66.39,
-   "pct": -7.21
+   "close": 174.64,
+   "pct": -6.38
   }
  ]
 }

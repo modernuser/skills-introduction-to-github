@@ -1,8 +1,8 @@
-# Quality scorecard — 2026-12-06
+# Quality scorecard — 2026-12-08
 
-- Tests: 236 passed in 10.05s
+- Tests: 236 passed in 15.33s
 - Broken internal links: 0
 - Secret-pattern hits: 0
 - Data health: degraded
-- Workflow reliability: 24/30 recent runs green
+- Workflow reliability: 23/30 recent runs green
 - Open findings: 0 critical / 0 high

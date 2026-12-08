@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T00:34:01Z",
+ "generated": "2026-12-08T22:27:00Z",
  "tests": {
   "passed": 236,
   "failed": 0,
   "ok": true,
-  "summary": "236 passed in 15.33s"
+  "summary": "236 passed in 8.50s"
  },
  "broken_internal_links": [],
  "secret_scan": {
@@ -24,8 +24,8 @@
  "published_freshness": {
   "checked": true,
   "ok": true,
-  "published_newest": "2026-12-07",
-  "expected_through": "2026-12-07",
+  "published_newest": "2026-12-08",
+  "expected_through": "2026-12-08",
   "sessions_behind": 0
  },
  "workflow_reliability": {

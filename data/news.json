@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-09T00:38:29Z",
+ "updated": "2026-12-09T05:54:06Z",
  "news": {
   "NVDA": [
    {
-    "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-    "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-    "pubDate": "Wed, 09 Dec 2026 00:33:56 +0000"
+    "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
+    "pubDate": "Wed, 09 Dec 2026 04:25:59 +0000"
    },
    {
-    "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-    "link": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
-    "pubDate": "Wed, 09 Dec 2026 00:09:02 +0000"
+    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+    "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+    "pubDate": "Wed, 09 Dec 2026 04:21:08 +0000"
    },
    {
-    "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-    "link": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
-    "pubDate": "Wed, 09 Dec 2026 00:07:38 +0000"
+    "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+    "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+    "pubDate": "Wed, 09 Dec 2026 04:05:55 +0000"
    }
   ],
   "AMD": [
@@ -71,6 +71,11 @@
   ],
   "INTC": [
    {
+    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+    "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+    "pubDate": "Wed, 09 Dec 2026 04:21:08 +0000"
+   },
+   {
     "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
     "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "pubDate": "Tue, 08 Dec 2026 21:12:16 +0000"
@@ -79,11 +84,6 @@
     "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
     "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html?.tsrc=rss",
     "pubDate": "Tue, 08 Dec 2026 21:11:33 +0000"
-   },
-   {
-    "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
-    "link": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-    "pubDate": "Tue, 08 Dec 2026 20:55:51 +0000"
    }
   ],
   "MU": [
@@ -122,6 +122,11 @@
   ],
   "WDC": [
    {
+    "title": "What Is Western Digital (WDC) Revealing With Its New TrackFlex Technology?",
+    "link": "https://finance.yahoo.com/technology/ai/articles/western-digital-wdc-revealing-trackflex-042703149.html?.tsrc=rss",
+    "pubDate": "Wed, 09 Dec 2026 04:27:03 +0000"
+   },
+   {
     "title": "WD Introduces TrackFlex\u2122 Technology to Make UltraSMR Easier to Adopt, Giving Cloud and AI Providers More Economically Scalable Capacity",
     "link": "https://finance.yahoo.com/technology/articles/wd-introduces-trackflex-technology-ultrasmr-140000007.html?.tsrc=rss",
     "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000"
@@ -130,14 +135,14 @@
     "title": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
     "link": "https://finance.yahoo.com/technology/ai/articles/western-digitals-neocloud-opportunity-fuel-132500724.html?.tsrc=rss",
     "pubDate": "Tue, 08 Dec 2026 13:25:00 +0000"
-   },
-   {
-    "title": "Western Digital, Seagate Up 13% and 11% in a Month. Bernstein Sees \u201cPurchase Orders Out of Four or Five Quarters\u201d",
-    "link": "https://www.tikr.com/blog/western-digital-seagate-up-13-and-11-in-a-month-bernstein-sees-purchase-orders-out-of-four-or-five-quarters?ref=yahoofinance&tlnk=yf-261208-7328f7jf&.tsrc=rss",
-    "pubDate": "Tue, 08 Dec 2026 10:26:38 +0000"
    }
   ],
   "STX": [
+   {
+    "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
+    "link": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
+    "pubDate": "Tue, 08 Dec 2026 21:40:24 +0000"
+   },
    {
     "title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
     "link": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
@@ -147,11 +152,6 @@
     "title": "Western Digital, Seagate Up 13% and 11% in a Month. Bernstein Sees \u201cPurchase Orders Out of Four or Five Quarters\u201d",
     "link": "https://www.tikr.com/blog/western-digital-seagate-up-13-and-11-in-a-month-bernstein-sees-purchase-orders-out-of-four-or-five-quarters?ref=yahoofinance&tlnk=yf-261208-7328f7jf&.tsrc=rss",
     "pubDate": "Tue, 08 Dec 2026 10:26:38 +0000"
-   },
-   {
-    "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?",
-    "link": "https://www.barchart.com/story/news/9182107/seagate-vs-western-digital-after-goldman-s-downgrade-which-ai-storage-dividend-stock-is-the-better-buy?.tsrc=rss",
-    "pubDate": "Tue, 08 Dec 2026 10:23:41 +0000"
    }
   ],
   "SOXX": [

@@ -1,15 +1,159 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "window_days": 14,
  "trigger_pct": 5.0,
  "entries": [
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 9.6,
+   "last_close": 184.56,
+   "first_entered": "2026-10-16"
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 7.06,
+   "last_close": 223.47,
+   "first_entered": "2026-11-19"
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 8.15,
+   "last_close": 188.88,
+   "first_entered": "2026-10-09"
+  },
+  {
+   "symbol": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "entered": "2026-12-08",
+   "trigger_pct": 11.48,
+   "last_close": 178.39,
+   "first_entered": "2026-10-26"
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai Technologies",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 5.97,
+   "last_close": 113.62,
+   "first_entered": "2026-09-21"
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "entered": "2026-12-08",
+   "trigger_pct": 11.4,
+   "last_close": 433.38,
+   "first_entered": "2026-09-21"
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 5.76,
+   "last_close": 117.01,
+   "first_entered": "2026-11-05"
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 6.76,
+   "last_close": 286.19,
+   "first_entered": "2026-12-03"
+  },
+  {
+   "symbol": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 7.3,
+   "last_close": 47.18,
+   "first_entered": "2026-09-03"
+  },
+  {
+   "symbol": "CDNS",
+   "name": "Cadence Design Systems",
+   "sector": "Information Technology",
+   "entered": "2026-12-08",
+   "trigger_pct": 5.81,
+   "last_close": 307.0,
+   "first_entered": "2026-10-01"
+  },
+  {
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "sector": "Communication Services",
+   "entered": "2026-12-08",
+   "trigger_pct": 8.55,
+   "last_close": 27.31,
+   "first_entered": "2026-12-08"
+  },
+  {
+   "symbol": "BR",
+   "name": "Broadridge Financial Solutions",
+   "sector": "Industrials",
+   "entered": "2026-12-08",
+   "trigger_pct": 5.24,
+   "last_close": 196.54,
+   "first_entered": "2026-12-08"
+  },
+  {
+   "symbol": "OTIS",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
+   "entered": "2026-12-08",
+   "trigger_pct": -5.41,
+   "last_close": 73.54,
+   "first_entered": "2026-12-08"
+  },
+  {
+   "symbol": "ALB",
+   "name": "Albemarle Corporation",
+   "sector": "Materials",
+   "entered": "2026-12-08",
+   "trigger_pct": -5.58,
+   "last_close": 79.71,
+   "first_entered": "2026-12-08"
+  },
+  {
+   "symbol": "JKHY",
+   "name": "Jack Henry & Associates",
+   "sector": "Financials",
+   "entered": "2026-12-08",
+   "trigger_pct": -6.47,
+   "last_close": 162.39,
+   "first_entered": "2026-12-08"
+  },
+  {
+   "symbol": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "entered": "2026-12-08",
+   "trigger_pct": -6.74,
+   "last_close": 3018.95,
+   "first_entered": "2026-12-08"
+  },
   {
    "symbol": "DELL",
    "name": "Dell Technologies",
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.92,
-   "last_close": 334.14,
+   "last_close": 341.99,
    "first_entered": "2026-10-15"
   },
   {
@@ -18,17 +162,8 @@
    "sector": "Financials",
    "entered": "2026-12-07",
    "trigger_pct": 7.92,
-   "last_close": 98.55,
+   "last_close": 98.67,
    "first_entered": "2026-10-15"
-  },
-  {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "sector": "Information Technology",
-   "entered": "2026-12-07",
-   "trigger_pct": -5.53,
-   "last_close": 168.39,
-   "first_entered": "2026-10-16"
   },
   {
    "symbol": "BE",
@@ -36,7 +171,7 @@
    "sector": "Industrials",
    "entered": "2026-12-07",
    "trigger_pct": -9.39,
-   "last_close": 195.27,
+   "last_close": 188.74,
    "first_entered": "2026-09-29"
   },
   {
@@ -45,7 +180,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -6.17,
-   "last_close": 509.63,
+   "last_close": 513.79,
    "first_entered": "2026-08-12"
   },
   {
@@ -54,7 +189,7 @@
    "sector": "Industrials",
    "entered": "2026-12-07",
    "trigger_pct": -8.76,
-   "last_close": 174.77,
+   "last_close": 178.85,
    "first_entered": "2026-10-15"
   },
   {
@@ -63,7 +198,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.99,
-   "last_close": 69.55,
+   "last_close": 69.98,
    "first_entered": "2026-10-14"
   },
   {
@@ -72,7 +207,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.91,
-   "last_close": 23.08,
+   "last_close": 22.34,
    "first_entered": "2026-10-14"
   },
   {
@@ -81,7 +216,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.16,
-   "last_close": 107.1,
+   "last_close": 106.85,
    "first_entered": "2026-09-04"
   },
   {
@@ -90,7 +225,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.85,
-   "last_close": 221.81,
+   "last_close": 221.44,
    "first_entered": "2026-09-04"
   },
   {
@@ -99,7 +234,7 @@
    "sector": "Industrials",
    "entered": "2026-12-07",
    "trigger_pct": -6.85,
-   "last_close": 731.42,
+   "last_close": 739.55,
    "first_entered": "2026-10-15"
   },
   {
@@ -108,7 +243,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.72,
-   "last_close": 130.87,
+   "last_close": 129.86,
    "first_entered": "2026-11-05"
   },
   {
@@ -117,17 +252,8 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -8.17,
-   "last_close": 245.47,
+   "last_close": 257.23,
    "first_entered": "2026-10-16"
-  },
-  {
-   "symbol": "OKTA",
-   "name": "Okta, Inc.",
-   "sector": "Information Technology",
-   "entered": "2026-12-07",
-   "trigger_pct": -8.61,
-   "last_close": 208.74,
-   "first_entered": "2026-11-19"
   },
   {
    "symbol": "SNDK",
@@ -135,7 +261,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -11.35,
-   "last_close": 90.83,
+   "last_close": 89.6,
    "first_entered": "2026-10-12"
   },
   {
@@ -144,7 +270,7 @@
    "sector": "Health Care",
    "entered": "2026-12-07",
    "trigger_pct": 5.12,
-   "last_close": 76.23,
+   "last_close": 78.05,
    "first_entered": "2026-12-03"
   },
   {
@@ -153,7 +279,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -6.73,
-   "last_close": 678.12,
+   "last_close": 665.15,
    "first_entered": "2026-10-14"
   },
   {
@@ -162,17 +288,8 @@
    "sector": "Industrials",
    "entered": "2026-12-07",
    "trigger_pct": -5.55,
-   "last_close": 214.94,
+   "last_close": 212.68,
    "first_entered": "2026-10-14"
-  },
-  {
-   "symbol": "DDOG",
-   "name": "Datadog",
-   "sector": "Information Technology",
-   "entered": "2026-12-07",
-   "trigger_pct": -6.38,
-   "last_close": 174.64,
-   "first_entered": "2026-10-09"
   },
   {
    "symbol": "WDC",
@@ -180,7 +297,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-07",
    "trigger_pct": -5.33,
-   "last_close": 298.83,
+   "last_close": 298.52,
    "first_entered": "2026-10-06"
   },
   {
@@ -189,7 +306,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-07",
    "trigger_pct": -5.53,
-   "last_close": 96.89,
+   "last_close": 96.12,
    "first_entered": "2026-11-30"
   },
   {
@@ -198,17 +315,8 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-07",
    "trigger_pct": -10.36,
-   "last_close": 368.12,
+   "last_close": 364.7,
    "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "CHTR",
-   "name": "Charter Communications",
-   "sector": "Communication Services",
-   "entered": "2026-12-07",
-   "trigger_pct": 6.47,
-   "last_close": 160.02,
-   "first_entered": "2026-10-26"
   },
   {
    "symbol": "TSCO",
@@ -216,7 +324,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-07",
    "trigger_pct": -6.95,
-   "last_close": 34.79,
+   "last_close": 34.97,
    "first_entered": "2026-11-24"
   },
   {
@@ -225,7 +333,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-07",
    "trigger_pct": 5.37,
-   "last_close": 180.59,
+   "last_close": 174.04,
    "first_entered": "2026-10-26"
   },
   {
@@ -234,7 +342,7 @@
    "sector": "Health Care",
    "entered": "2026-12-07",
    "trigger_pct": -5.36,
-   "last_close": 344.0,
+   "last_close": 341.69,
    "first_entered": "2026-09-24"
   },
   {
@@ -243,7 +351,7 @@
    "sector": "Industrials",
    "entered": "2026-12-07",
    "trigger_pct": -5.02,
-   "last_close": 137.04,
+   "last_close": 137.53,
    "first_entered": "2026-11-23"
   },
   {
@@ -252,7 +360,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-07",
    "trigger_pct": -5.38,
-   "last_close": 75.99,
+   "last_close": 75.75,
    "first_entered": "2026-12-07"
   },
   {
@@ -261,7 +369,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.91,
-   "last_close": 146.71,
+   "last_close": 146.79,
    "first_entered": "2026-08-04"
   },
   {
@@ -270,7 +378,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -8.12,
-   "last_close": 1307.28,
+   "last_close": 1299.29,
    "first_entered": "2026-09-14"
   },
   {
@@ -279,7 +387,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -8.01,
-   "last_close": 428.69,
+   "last_close": 418.96,
    "first_entered": "2026-10-16"
   },
   {
@@ -288,7 +396,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.79,
-   "last_close": 108.2,
+   "last_close": 112.43,
    "first_entered": "2026-09-21"
   },
   {
@@ -297,7 +405,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -6.49,
-   "last_close": 60.56,
+   "last_close": 58.6,
    "first_entered": "2026-11-05"
   },
   {
@@ -306,17 +414,8 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -6.35,
-   "last_close": 258.26,
+   "last_close": 255.08,
    "first_entered": "2026-10-29"
-  },
-  {
-   "symbol": "AKAM",
-   "name": "Akamai Technologies",
-   "sector": "Information Technology",
-   "entered": "2026-12-04",
-   "trigger_pct": 7.28,
-   "last_close": 107.22,
-   "first_entered": "2026-09-21"
   },
   {
    "symbol": "COHR",
@@ -324,7 +423,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -9.53,
-   "last_close": 238.95,
+   "last_close": 230.5,
    "first_entered": "2026-08-04"
   },
   {
@@ -333,7 +432,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.25,
-   "last_close": 270.39,
+   "last_close": 263.74,
    "first_entered": "2026-10-01"
   },
   {
@@ -342,7 +441,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.68,
-   "last_close": 552.29,
+   "last_close": 557.22,
    "first_entered": "2026-08-04"
   },
   {
@@ -351,7 +450,7 @@
    "sector": "Industrials",
    "entered": "2026-12-04",
    "trigger_pct": -5.4,
-   "last_close": 1138.7,
+   "last_close": 1137.95,
    "first_entered": "2026-10-06"
   },
   {
@@ -360,7 +459,7 @@
    "sector": "Financials",
    "entered": "2026-12-04",
    "trigger_pct": -5.66,
-   "last_close": 69.09,
+   "last_close": 69.38,
    "first_entered": "2026-10-15"
   },
   {
@@ -369,7 +468,7 @@
    "sector": "Utilities",
    "entered": "2026-12-04",
    "trigger_pct": -5.86,
-   "last_close": 243.23,
+   "last_close": 240.12,
    "first_entered": "2026-10-06"
   },
   {
@@ -378,7 +477,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -7.82,
-   "last_close": 310.22,
+   "last_close": 312.04,
    "first_entered": "2026-10-28"
   },
   {
@@ -387,7 +486,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-04",
    "trigger_pct": 5.83,
-   "last_close": 12.11,
+   "last_close": 11.79,
    "first_entered": "2026-12-02"
   },
   {
@@ -396,7 +495,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -7.22,
-   "last_close": 55.64,
+   "last_close": 55.35,
    "first_entered": "2026-09-08"
   },
   {
@@ -405,7 +504,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -7.21,
-   "last_close": 63.94,
+   "last_close": 62.22,
    "first_entered": "2026-11-05"
   },
   {
@@ -414,7 +513,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -6.85,
-   "last_close": 190.42,
+   "last_close": 188.97,
    "first_entered": "2026-08-04"
   },
   {
@@ -423,7 +522,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -9.44,
-   "last_close": 94.8,
+   "last_close": 97.18,
    "first_entered": "2026-10-28"
   },
   {
@@ -432,7 +531,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.6,
-   "last_close": 140.18,
+   "last_close": 139.71,
    "first_entered": "2026-10-14"
   },
   {
@@ -441,7 +540,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -6.53,
-   "last_close": 312.06,
+   "last_close": 316.38,
    "first_entered": "2026-09-14"
   },
   {
@@ -450,7 +549,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-04",
    "trigger_pct": -5.11,
-   "last_close": 110.45,
+   "last_close": 109.83,
    "first_entered": "2026-10-22"
   },
   {
@@ -459,7 +558,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-04",
    "trigger_pct": 5.88,
-   "last_close": 654.76,
+   "last_close": 662.44,
    "first_entered": "2026-12-04"
   },
   {
@@ -468,7 +567,7 @@
    "sector": "Health Care",
    "entered": "2026-12-04",
    "trigger_pct": 5.68,
-   "last_close": 61.77,
+   "last_close": 59.94,
    "first_entered": "2026-12-04"
   },
   {
@@ -477,7 +576,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": 6.24,
-   "last_close": 78.2,
+   "last_close": 76.05,
    "first_entered": "2026-11-11"
   },
   {
@@ -486,7 +585,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": -6.56,
-   "last_close": 237.82,
+   "last_close": 240.1,
    "first_entered": "2026-12-02"
   },
   {
@@ -495,7 +594,7 @@
    "sector": "Industrials",
    "entered": "2026-12-03",
    "trigger_pct": -7.51,
-   "last_close": 28.61,
+   "last_close": 29.68,
    "first_entered": "2026-12-02"
   },
   {
@@ -504,17 +603,8 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": 15.14,
-   "last_close": 455.14,
+   "last_close": 471.11,
    "first_entered": "2026-10-09"
-  },
-  {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "sector": "Communication Services",
-   "entered": "2026-12-03",
-   "trigger_pct": -5.61,
-   "last_close": 389.04,
-   "first_entered": "2026-09-21"
   },
   {
    "symbol": "TTWO",
@@ -522,7 +612,7 @@
    "sector": "Communication Services",
    "entered": "2026-12-03",
    "trigger_pct": -5.19,
-   "last_close": 232.03,
+   "last_close": 237.24,
    "first_entered": "2026-11-04"
   },
   {
@@ -531,16 +621,7 @@
    "sector": "Industrials",
    "entered": "2026-12-03",
    "trigger_pct": 5.63,
-   "last_close": 1135.0601,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "CSCO",
-   "name": "Cisco",
-   "sector": "Information Technology",
-   "entered": "2026-12-03",
-   "trigger_pct": 7.24,
-   "last_close": 110.64,
+   "last_close": 1127.0601,
    "first_entered": "2026-11-05"
   },
   {
@@ -549,7 +630,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": 17.55,
-   "last_close": 395.88,
+   "last_close": 412.53,
    "first_entered": "2026-11-23"
   },
   {
@@ -558,7 +639,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": -5.5,
-   "last_close": 180.21,
+   "last_close": 183.38,
    "first_entered": "2026-11-17"
   },
   {
@@ -567,7 +648,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": 7.4,
-   "last_close": 247.95,
+   "last_close": 251.95,
    "first_entered": "2026-11-19"
   },
   {
@@ -576,16 +657,7 @@
    "sector": "Health Care",
    "entered": "2026-12-03",
    "trigger_pct": 19.48,
-   "last_close": 294.99,
-   "first_entered": "2026-12-03"
-  },
-  {
-   "symbol": "IBM",
-   "name": "IBM",
-   "sector": "Information Technology",
-   "entered": "2026-12-03",
-   "trigger_pct": 9.14,
-   "last_close": 268.08,
+   "last_close": 300.06,
    "first_entered": "2026-12-03"
   },
   {
@@ -594,7 +666,7 @@
    "sector": "Industrials",
    "entered": "2026-12-03",
    "trigger_pct": 6.12,
-   "last_close": 137.85,
+   "last_close": 142.33,
    "first_entered": "2026-12-03"
   },
   {
@@ -603,7 +675,7 @@
    "sector": "Industrials",
    "entered": "2026-12-03",
    "trigger_pct": 5.47,
-   "last_close": 363.87,
+   "last_close": 361.85,
    "first_entered": "2026-12-03"
   },
   {
@@ -612,7 +684,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-03",
    "trigger_pct": -5.45,
-   "last_close": 100.47,
+   "last_close": 100.4,
    "first_entered": "2026-12-03"
   },
   {
@@ -621,7 +693,7 @@
    "sector": "Energy",
    "entered": "2026-12-03",
    "trigger_pct": -6.35,
-   "last_close": 44.37,
+   "last_close": 44.69,
    "first_entered": "2026-12-03"
   },
   {
@@ -630,7 +702,7 @@
    "sector": "Consumer Staples",
    "entered": "2026-12-03",
    "trigger_pct": -11.52,
-   "last_close": 19.84,
+   "last_close": 19.4,
    "first_entered": "2026-12-03"
   },
   {
@@ -639,7 +711,7 @@
    "sector": "Industrials",
    "entered": "2026-12-02",
    "trigger_pct": -5.87,
-   "last_close": 380.47,
+   "last_close": 397.42,
    "first_entered": "2026-11-05"
   },
   {
@@ -648,7 +720,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-02",
    "trigger_pct": 9.0,
-   "last_close": 191.2,
+   "last_close": 193.62,
    "first_entered": "2026-10-15"
   },
   {
@@ -657,7 +729,7 @@
    "sector": "Materials",
    "entered": "2026-12-02",
    "trigger_pct": -6.3,
-   "last_close": 32.05,
+   "last_close": 30.75,
    "first_entered": "2026-11-24"
   },
   {
@@ -666,7 +738,7 @@
    "sector": "Information Technology",
    "entered": "2026-12-02",
    "trigger_pct": 8.88,
-   "last_close": 177.56,
+   "last_close": 184.42,
    "first_entered": "2026-10-09"
   },
   {
@@ -675,7 +747,7 @@
    "sector": "Utilities",
    "entered": "2026-12-02",
    "trigger_pct": 7.4,
-   "last_close": 98.69,
+   "last_close": 97.07,
    "first_entered": "2026-10-06"
   },
   {
@@ -684,7 +756,7 @@
    "sector": "Industrials",
    "entered": "2026-12-02",
    "trigger_pct": 6.62,
-   "last_close": 328.21,
+   "last_close": 329.02,
    "first_entered": "2026-10-22"
   },
   {
@@ -693,7 +765,7 @@
    "sector": "Utilities",
    "entered": "2026-12-02",
    "trigger_pct": 6.07,
-   "last_close": 129.21,
+   "last_close": 131.05,
    "first_entered": "2026-10-06"
   },
   {
@@ -702,7 +774,7 @@
    "sector": "Industrials",
    "entered": "2026-12-02",
    "trigger_pct": 5.7,
-   "last_close": 651.76,
+   "last_close": 648.67,
    "first_entered": "2026-10-22"
   },
   {
@@ -711,7 +783,7 @@
    "sector": "Financials",
    "entered": "2026-12-02",
    "trigger_pct": 5.66,
-   "last_close": 77.87,
+   "last_close": 77.84,
    "first_entered": "2026-11-04"
   },
   {
@@ -720,7 +792,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-02",
    "trigger_pct": 10.16,
-   "last_close": 18.24,
+   "last_close": 18.15,
    "first_entered": "2026-11-20"
   },
   {
@@ -729,7 +801,7 @@
    "sector": "Industrials",
    "entered": "2026-12-02",
    "trigger_pct": 14.21,
-   "last_close": 622.69,
+   "last_close": 621.05,
    "first_entered": "2026-10-22"
   },
   {
@@ -738,7 +810,7 @@
    "sector": "Health Care",
    "entered": "2026-12-02",
    "trigger_pct": -5.66,
-   "last_close": 180.44,
+   "last_close": 174.91,
    "first_entered": "2026-10-28"
   },
   {
@@ -747,7 +819,7 @@
    "sector": "Health Care",
    "entered": "2026-12-02",
    "trigger_pct": -6.81,
-   "last_close": 475.12,
+   "last_close": 466.82,
    "first_entered": "2026-11-04"
   },
   {
@@ -756,7 +828,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-12-02",
    "trigger_pct": -5.48,
-   "last_close": 188.98,
+   "last_close": 187.8,
    "first_entered": "2026-11-04"
   },
   {
@@ -765,7 +837,7 @@
    "sector": "Energy",
    "entered": "2026-12-02",
    "trigger_pct": 7.69,
-   "last_close": 72.59,
+   "last_close": 73.53,
    "first_entered": "2026-12-02"
   },
   {
@@ -774,7 +846,7 @@
    "sector": "Energy",
    "entered": "2026-12-02",
    "trigger_pct": 7.37,
-   "last_close": 309.38,
+   "last_close": 314.63,
    "first_entered": "2026-12-02"
   },
   {
@@ -783,7 +855,7 @@
    "sector": "Energy",
    "entered": "2026-12-02",
    "trigger_pct": 5.36,
-   "last_close": 33.03,
+   "last_close": 33.27,
    "first_entered": "2026-12-02"
   },
   {
@@ -792,7 +864,7 @@
    "sector": "Consumer Staples",
    "entered": "2026-12-02",
    "trigger_pct": -5.13,
-   "last_close": 139.56,
+   "last_close": 136.71,
    "first_entered": "2026-12-02"
   },
   {
@@ -801,7 +873,7 @@
    "sector": "Health Care",
    "entered": "2026-12-02",
    "trigger_pct": -5.81,
-   "last_close": 268.01,
+   "last_close": 269.39,
    "first_entered": "2026-12-02"
   },
   {
@@ -810,7 +882,7 @@
    "sector": "Real Estate",
    "entered": "2026-12-02",
    "trigger_pct": -7.86,
-   "last_close": 38.27,
+   "last_close": 39.17,
    "first_entered": "2026-12-02"
   },
   {
@@ -819,7 +891,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-30",
    "trigger_pct": -5.04,
-   "last_close": 184.04,
+   "last_close": 184.17,
    "first_entered": "2026-10-30"
   },
   {
@@ -828,7 +900,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-30",
    "trigger_pct": 5.51,
-   "last_close": 76.15,
+   "last_close": 76.95,
    "first_entered": "2026-10-22"
   },
   {
@@ -837,7 +909,7 @@
    "sector": "Health Care",
    "entered": "2026-11-30",
    "trigger_pct": 6.63,
-   "last_close": 258.39,
+   "last_close": 256.68,
    "first_entered": "2026-08-07"
   },
   {
@@ -846,7 +918,7 @@
    "sector": "Communication Services",
    "entered": "2026-11-30",
    "trigger_pct": 7.1,
-   "last_close": 283.98,
+   "last_close": 280.06,
    "first_entered": "2026-11-20"
   },
   {
@@ -855,7 +927,7 @@
    "sector": "Communication Services",
    "entered": "2026-11-30",
    "trigger_pct": 7.35,
-   "last_close": 287.75,
+   "last_close": 284.55,
    "first_entered": "2026-11-23"
   },
   {
@@ -864,7 +936,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-11-30",
    "trigger_pct": -5.78,
-   "last_close": 36.64,
+   "last_close": 37.26,
    "first_entered": "2026-11-30"
   },
   {
@@ -873,7 +945,7 @@
    "sector": "Materials",
    "entered": "2026-11-27",
    "trigger_pct": 5.35,
-   "last_close": 112.52,
+   "last_close": 111.36,
    "first_entered": "2026-11-04"
   },
   {
@@ -882,7 +954,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-27",
    "trigger_pct": 6.29,
-   "last_close": 155.93,
+   "last_close": 156.7,
    "first_entered": "2026-10-30"
   },
   {
@@ -891,7 +963,7 @@
    "sector": "Industrials",
    "entered": "2026-11-27",
    "trigger_pct": 6.18,
-   "last_close": 163.38,
+   "last_close": 164.95,
    "first_entered": "2026-11-27"
   },
   {
@@ -900,7 +972,7 @@
    "sector": "Health Care",
    "entered": "2026-11-27",
    "trigger_pct": -5.24,
-   "last_close": 546.05,
+   "last_close": 540.0,
    "first_entered": "2026-11-27"
   },
   {
@@ -909,7 +981,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-25",
    "trigger_pct": 6.44,
-   "last_close": 339.26,
+   "last_close": 338.2,
    "first_entered": "2026-11-05"
   },
   {
@@ -918,7 +990,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-25",
    "trigger_pct": 11.49,
-   "last_close": 31.23,
+   "last_close": 31.19,
    "first_entered": "2026-11-25"
   },
   {
@@ -927,17 +999,8 @@
    "sector": "Energy",
    "entered": "2026-11-25",
    "trigger_pct": 5.75,
-   "last_close": 83.54,
+   "last_close": 83.82,
    "first_entered": "2026-11-25"
-  },
-  {
-   "symbol": "HPE",
-   "name": "Hewlett Packard Enterprise",
-   "sector": "Information Technology",
-   "entered": "2026-11-24",
-   "trigger_pct": -16.31,
-   "last_close": 43.97,
-   "first_entered": "2026-09-03"
   },
   {
    "symbol": "KEYS",
@@ -945,7 +1008,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-24",
    "trigger_pct": -6.01,
-   "last_close": 290.51,
+   "last_close": 295.17,
    "first_entered": "2026-10-22"
   },
   {
@@ -954,7 +1017,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-24",
    "trigger_pct": -6.42,
-   "last_close": 236.45,
+   "last_close": 235.9,
    "first_entered": "2026-10-01"
   },
   {
@@ -963,7 +1026,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-24",
    "trigger_pct": -11.25,
-   "last_close": 274.31,
+   "last_close": 276.17,
    "first_entered": "2026-10-26"
   },
   {
@@ -972,7 +1035,7 @@
    "sector": "Information Technology",
    "entered": "2026-11-24",
    "trigger_pct": -5.03,
-   "last_close": 172.51,
+   "last_close": 176.27,
    "first_entered": "2026-10-14"
   },
   {
@@ -981,7 +1044,7 @@
    "sector": "Health Care",
    "entered": "2026-11-24",
    "trigger_pct": 5.11,
-   "last_close": 134.38,
+   "last_close": 137.6,
    "first_entered": "2026-11-04"
   },
   {
@@ -990,7 +1053,7 @@
    "sector": "Real Estate",
    "entered": "2026-11-24",
    "trigger_pct": 8.08,
-   "last_close": 33.24,
+   "last_close": 34.59,
    "first_entered": "2026-11-19"
   },
   {
@@ -999,7 +1062,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-11-24",
    "trigger_pct": 5.89,
-   "last_close": 34.19,
+   "last_close": 34.38,
    "first_entered": "2026-11-04"
   },
   {
@@ -1008,7 +1071,7 @@
    "sector": "Consumer Staples",
    "entered": "2026-11-24",
    "trigger_pct": 11.18,
-   "last_close": 150.17,
+   "last_close": 149.9,
    "first_entered": "2026-11-24"
   },
   {
@@ -1017,7 +1080,7 @@
    "sector": "Health Care",
    "entered": "2026-11-24",
    "trigger_pct": 5.55,
-   "last_close": 481.26,
+   "last_close": 481.12,
    "first_entered": "2026-11-24"
   },
   {
@@ -1026,7 +1089,7 @@
    "sector": "Consumer Discretionary",
    "entered": "2026-11-24",
    "trigger_pct": 5.5,
-   "last_close": 5569.0801,
+   "last_close": 5452.5,
    "first_entered": "2026-11-24"
   },
   {
@@ -1035,7 +1098,7 @@
    "sector": "Health Care",
    "entered": "2026-11-24",
    "trigger_pct": 5.33,
-   "last_close": 120.11,
+   "last_close": 116.84,
    "first_entered": "2026-11-24"
   },
   {
@@ -1044,296 +1107,8 @@
    "sector": "Consumer Staples",
    "entered": "2026-11-24",
    "trigger_pct": -8.6,
-   "last_close": 89.38,
+   "last_close": 88.39,
    "first_entered": "2026-11-24"
-  },
-  {
-   "symbol": "FCX",
-   "name": "Freeport-McMoRan",
-   "sector": "Materials",
-   "entered": "2026-11-23",
-   "trigger_pct": 8.09,
-   "last_close": 52.54,
-   "first_entered": "2026-10-14"
-  },
-  {
-   "symbol": "CAT",
-   "name": "Caterpillar Inc.",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.17,
-   "last_close": 563.69,
-   "first_entered": "2026-10-07"
-  },
-  {
-   "symbol": "FSLR",
-   "name": "First Solar",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.5,
-   "last_close": 147.14,
-   "first_entered": "2026-11-10"
-  },
-  {
-   "symbol": "TWLO",
-   "name": "Twilio",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.16,
-   "last_close": 182.08,
-   "first_entered": "2026-10-16"
-  },
-  {
-   "symbol": "IBKR",
-   "name": "Interactive Brokers",
-   "sector": "Financials",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.42,
-   "last_close": 75.76,
-   "first_entered": "2026-10-30"
-  },
-  {
-   "symbol": "CVNA",
-   "name": "Carvana",
-   "sector": "Consumer Discretionary",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.2,
-   "last_close": 74.48,
-   "first_entered": "2026-10-29"
-  },
-  {
-   "symbol": "CDNS",
-   "name": "Cadence Design Systems",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 8.01,
-   "last_close": 290.14,
-   "first_entered": "2026-10-01"
-  },
-  {
-   "symbol": "TEL",
-   "name": "TE Connectivity",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.5,
-   "last_close": 211.74,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "IR",
-   "name": "Ingersoll Rand",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.93,
-   "last_close": 88.21,
-   "first_entered": "2026-10-22"
-  },
-  {
-   "symbol": "META",
-   "name": "Meta Platforms",
-   "sector": "Communication Services",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.55,
-   "last_close": 650.6,
-   "first_entered": "2026-11-09"
-  },
-  {
-   "symbol": "APTV",
-   "name": "Aptiv",
-   "sector": "Consumer Discretionary",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.3,
-   "last_close": 36.78,
-   "first_entered": "2026-11-03"
-  },
-  {
-   "symbol": "ROK",
-   "name": "Rockwell Automation",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.68,
-   "last_close": 390.82,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "MOS",
-   "name": "Mosaic Company (The)",
-   "sector": "Materials",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.66,
-   "last_close": 20.81,
-   "first_entered": "2026-11-20"
-  },
-  {
-   "symbol": "SNPS",
-   "name": "Synopsys",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.78,
-   "last_close": 399.9,
-   "first_entered": "2026-11-20"
-  },
-  {
-   "symbol": "UAL",
-   "name": "United Airlines Holdings",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.6,
-   "last_close": 102.0,
-   "first_entered": "2026-11-04"
-  },
-  {
-   "symbol": "DAL",
-   "name": "Delta Air Lines",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.41,
-   "last_close": 80.61,
-   "first_entered": "2026-11-04"
-  },
-  {
-   "symbol": "FERG",
-   "name": "Ferguson Enterprises",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.06,
-   "last_close": 253.37,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "WAB",
-   "name": "Wabtec",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.46,
-   "last_close": 293.59,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "RL",
-   "name": "Ralph Lauren Corporation",
-   "sector": "Consumer Discretionary",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.08,
-   "last_close": 387.79,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "IVZ",
-   "name": "Invesco",
-   "sector": "Financials",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.9,
-   "last_close": 28.61,
-   "first_entered": "2026-11-05"
-  },
-  {
-   "symbol": "HUBB",
-   "name": "Hubbell Incorporated",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 7.69,
-   "last_close": 437.33,
-   "first_entered": "2026-10-28"
-  },
-  {
-   "symbol": "ILMN",
-   "name": "Illumina, Inc.",
-   "sector": "Health Care",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.46,
-   "last_close": 212.25,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "ZBRA",
-   "name": "Zebra Technologies",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 6.2,
-   "last_close": 325.83,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "TRMB",
-   "name": "Trimble Inc.",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.95,
-   "last_close": 54.82,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "TT",
-   "name": "Trane Technologies",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.72,
-   "last_close": 405.71,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "CMI",
-   "name": "Cummins",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.55,
-   "last_close": 431.11,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "TPR",
-   "name": "Tapestry, Inc.",
-   "sector": "Consumer Discretionary",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.51,
-   "last_close": 125.17,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "TDY",
-   "name": "Teledyne Technologies",
-   "sector": "Information Technology",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.36,
-   "last_close": 649.61,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "ARES",
-   "name": "Ares Management",
-   "sector": "Financials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.34,
-   "last_close": 131.99,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "PH",
-   "name": "Parker Hannifin",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.31,
-   "last_close": 948.06,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "APO",
-   "name": "Apollo Global Management",
-   "sector": "Financials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.2,
-   "last_close": 117.95,
-   "first_entered": "2026-11-23"
-  },
-  {
-   "symbol": "NDSN",
-   "name": "Nordson Corporation",
-   "sector": "Industrials",
-   "entered": "2026-11-23",
-   "trigger_pct": 5.02,
-   "last_close": 328.0,
-   "first_entered": "2026-11-23"
   }
  ]
 }

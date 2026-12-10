@@ -1,172 +1,196 @@
 {
- "updated": "2026-12-10T09:45:58Z",
+ "updated": "2026-12-10T14:25:25Z",
  "session": "pre",
  "quotes": {
   "AAPL": {
-   "price": 348.16,
+   "price": 348.17,
    "prev_close": 354.05,
    "pct": -1.66,
-   "time": "2026-12-10T09:41:18Z",
+   "time": "2026-12-10T14:25:23Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "GOOGL": {
-   "price": 281.01,
+   "price": 278.96,
    "prev_close": 284.55,
-   "pct": -1.24,
-   "time": "2026-12-10T09:44:32Z",
+   "pct": -1.96,
+   "time": "2026-12-10T14:25:24Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "AMZN": {
-   "price": 254.43,
+   "price": 253.81,
    "prev_close": 259.43,
-   "pct": -1.93,
-   "time": "2026-12-10T09:45:32Z",
+   "pct": -2.17,
+   "time": "2026-12-10T14:25:20Z",
+   "session": "pre",
+   "source": "yahoo-chart-prepost"
+  },
+  "WMT": {
+   "price": 124.86,
+   "prev_close": 126.31,
+   "pct": -1.15,
+   "time": "2026-12-10T14:25:00Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "XOM": {
-   "price": 163.0,
+   "price": 162.9397,
    "prev_close": 162.74,
-   "pct": 0.16,
-   "time": "2026-12-10T09:27:05Z",
+   "pct": 0.12,
+   "time": "2026-12-10T14:20:33Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "JPM": {
-   "price": 311.06,
+   "price": 308.8522,
    "prev_close": 311.53,
-   "pct": -0.15,
-   "time": "2026-12-10T09:00:00Z",
+   "pct": -0.86,
+   "time": "2026-12-10T14:15:03Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "LLY": {
-   "price": 1404.03,
+   "price": 1404.92,
    "prev_close": 1424.1,
-   "pct": -1.41,
-   "time": "2026-12-10T09:11:48Z",
+   "pct": -1.35,
+   "time": "2026-12-10T14:23:57Z",
+   "session": "pre",
+   "source": "yahoo-chart-prepost"
+  },
+  "GE": {
+   "price": 343.6,
+   "prev_close": 334.71,
+   "pct": 2.66,
+   "time": "2026-12-10T13:30:00Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "LIN": {
-   "price": 517.18,
+   "price": 514.91,
    "prev_close": 517.4,
-   "pct": -0.04,
-   "time": "2026-12-10T09:00:10Z",
+   "pct": -0.48,
+   "time": "2026-12-10T14:23:02Z",
+   "session": "pre",
+   "source": "yahoo-chart-prepost"
+  },
+  "PLD": {
+   "price": 126.6,
+   "prev_close": 128.08,
+   "pct": -1.16,
+   "time": "2026-12-10T13:44:21Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "NEE": {
-   "price": 84.71,
+   "price": 84.475,
    "prev_close": 85.39,
-   "pct": -0.8,
-   "time": "2026-12-10T09:06:39Z",
+   "pct": -1.07,
+   "time": "2026-12-10T14:08:56Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "NVDA": {
-   "price": 133.4,
+   "price": 130.85,
    "prev_close": 129.86,
-   "pct": 2.73,
-   "time": "2026-12-10T09:45:53Z",
+   "pct": 0.76,
+   "time": "2026-12-10T14:25:25Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "AMD": {
-   "price": 427.57,
+   "price": 426.33,
    "prev_close": 418.96,
-   "pct": 2.06,
-   "time": "2026-12-10T09:44:56Z",
+   "pct": 1.76,
+   "time": "2026-12-10T14:25:00Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "AVGO": {
-   "price": 321.1,
+   "price": 316.37,
    "prev_close": 312.04,
-   "pct": 2.9,
-   "time": "2026-12-10T09:45:42Z",
+   "pct": 1.39,
+   "time": "2026-12-10T14:25:24Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "TSM": {
-   "price": 336.527,
+   "price": 334.61,
    "prev_close": 337.64,
-   "pct": -0.33,
-   "time": "2026-12-10T09:44:10Z",
+   "pct": -0.9,
+   "time": "2026-12-10T14:25:18Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "INTC": {
-   "price": 55.8,
+   "price": 55.5118,
    "prev_close": 55.35,
-   "pct": 0.81,
-   "time": "2026-12-10T09:45:56Z",
+   "pct": 0.29,
+   "time": "2026-12-10T14:25:25Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "MU": {
-   "price": 719.3595,
+   "price": 723.73,
    "prev_close": 665.055,
-   "pct": 8.17,
-   "time": "2026-12-10T09:45:58Z",
+   "pct": 8.82,
+   "time": "2026-12-10T14:25:25Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "SNDK": {
-   "price": 90.32,
+   "price": 90.6,
    "prev_close": 89.6,
-   "pct": 0.8,
-   "time": "2026-12-10T09:45:51Z",
+   "pct": 1.12,
+   "time": "2026-12-10T14:25:25Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "WDC": {
-   "price": 306.67,
+   "price": 307.01,
    "prev_close": 298.52,
-   "pct": 2.73,
-   "time": "2026-12-10T09:45:26Z",
+   "pct": 2.84,
+   "time": "2026-12-10T14:24:17Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "STX": {
-   "price": 521.97,
+   "price": 524.0,
    "prev_close": 513.79,
-   "pct": 1.59,
-   "time": "2026-12-10T09:43:23Z",
+   "pct": 1.99,
+   "time": "2026-12-10T14:22:13Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "SOXX": {
-   "price": 133.13,
+   "price": 132.65,
    "prev_close": 130.95,
-   "pct": 1.66,
-   "time": "2026-12-10T09:45:23Z",
+   "pct": 1.3,
+   "time": "2026-12-10T14:25:25Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "SOXL": {
-   "price": 34.12,
+   "price": 33.75,
    "prev_close": 32.65,
-   "pct": 4.5,
-   "time": "2026-12-10T09:45:56Z",
+   "pct": 3.37,
+   "time": "2026-12-10T14:25:26Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "QQQ": {
-   "price": 646.97,
+   "price": 644.59,
    "prev_close": 649.73,
-   "pct": -0.42,
-   "time": "2026-12-10T09:45:53Z",
+   "pct": -0.79,
+   "time": "2026-12-10T14:25:18Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   },
   "SPY": {
-   "price": 719.99,
+   "price": 717.1,
    "prev_close": 724.36,
-   "pct": -0.6,
-   "time": "2026-12-10T09:45:10Z",
+   "pct": -1.0,
+   "time": "2026-12-10T14:25:20Z",
    "session": "pre",
    "source": "yahoo-chart-prepost"
   }

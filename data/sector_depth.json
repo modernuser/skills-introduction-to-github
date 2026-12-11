@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T10:31:36Z",
+ "generated": "2026-12-11T11:41:49Z",
  "method": "annualised stdev of the last 30 daily returns",
  "note": "Volatility measures how violently these prices have already moved, in both directions. Risk measure, not a forecast and not a recommendation.",
  "window_sessions": 30,
@@ -10,902 +10,902 @@
    {
     "symbol": "APP",
     "name": "AppLovin",
-    "vol_30d": 120.42,
+    "vol_30d": 120.18,
     "sessions": 30,
-    "last_close": 437.0,
-    "as_of": "2026-12-09"
+    "last_close": 438.37,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "RDDT",
     "name": "Reddit",
-    "vol_30d": 103.39,
+    "vol_30d": 103.54,
     "sessions": 30,
-    "last_close": 96.29,
-    "as_of": "2026-12-09"
+    "last_close": 93.52,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CHTR",
     "name": "Charter Communications",
-    "vol_30d": 67.45,
+    "vol_30d": 69.59,
     "sessions": 30,
-    "last_close": 182.07,
-    "as_of": "2026-12-09"
+    "last_close": 174.56,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ECHO",
     "name": "EchoStar",
-    "vol_30d": 61.31,
+    "vol_30d": 60.53,
     "sessions": 30,
-    "last_close": 96.43,
-    "as_of": "2026-12-09"
+    "last_close": 94.19,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "TTWO",
     "name": "Take-Two Interactive",
-    "vol_30d": 54.89,
+    "vol_30d": 57.39,
     "sessions": 30,
-    "last_close": 240.51,
-    "as_of": "2026-12-09"
+    "last_close": 225.8,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc. (Class A)",
-    "vol_30d": 54.47,
+    "vol_30d": 55.08,
     "sessions": 30,
-    "last_close": 282.54,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "GOOG",
-    "name": "Alphabet Inc. (Class C)",
-    "vol_30d": 52.3,
-    "sessions": 30,
-    "last_close": 278.59,
-    "as_of": "2026-12-09"
+    "last_close": 271.98,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "SKYD",
     "name": "Skydance",
-    "vol_30d": 49.49,
+    "vol_30d": 54.64,
     "sessions": 30,
-    "last_close": 6.45,
-    "as_of": "2026-12-09"
+    "last_close": 6.93,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "GOOG",
+    "name": "Alphabet Inc. (Class C)",
+    "vol_30d": 52.81,
+    "sessions": 30,
+    "last_close": 268.34,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NWS",
     "name": "News Corp (Class B)",
-    "vol_30d": 47.89,
+    "vol_30d": 48.09,
     "sessions": 30,
-    "last_close": 30.41,
-    "as_of": "2026-12-09"
+    "last_close": 29.58,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NWSA",
     "name": "News Corp (Class A)",
-    "vol_30d": 46.32,
+    "vol_30d": 46.3,
     "sessions": 30,
-    "last_close": 26.94,
-    "as_of": "2026-12-09"
+    "last_close": 26.36,
+    "as_of": "2026-12-10"
    }
   ],
   "Consumer Discretionary": [
    {
     "symbol": "CVNA",
     "name": "Carvana",
-    "vol_30d": 73.38,
+    "vol_30d": 73.87,
     "sessions": 30,
-    "last_close": 75.94,
-    "as_of": "2026-12-09"
+    "last_close": 74.27,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "TSLA",
     "name": "Tesla, Inc.",
-    "vol_30d": 70.88,
+    "vol_30d": 70.87,
     "sessions": 30,
-    "last_close": 349.02,
-    "as_of": "2026-12-09"
+    "last_close": 347.87,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NCLH",
     "name": "Norwegian Cruise Line Holdings",
-    "vol_30d": 67.69,
+    "vol_30d": 67.95,
     "sessions": 30,
-    "last_close": 19.07,
-    "as_of": "2026-12-09"
+    "last_close": 18.74,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "EXPE",
     "name": "Expedia Group",
-    "vol_30d": 62.3,
+    "vol_30d": 63.45,
     "sessions": 30,
-    "last_close": 259.61,
-    "as_of": "2026-12-09"
+    "last_close": 248.29,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DASH",
     "name": "DoorDash",
-    "vol_30d": 60.22,
+    "vol_30d": 61.12,
     "sessions": 30,
-    "last_close": 172.505,
-    "as_of": "2026-12-09"
+    "last_close": 166.38,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "WSM",
     "name": "Williams-Sonoma, Inc.",
-    "vol_30d": 60.22,
+    "vol_30d": 60.59,
     "sessions": 30,
-    "last_close": 189.4,
-    "as_of": "2026-12-09"
+    "last_close": 183.16,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ABNB",
     "name": "Airbnb",
-    "vol_30d": 50.88,
+    "vol_30d": 51.45,
     "sessions": 30,
-    "last_close": 189.58,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "CCL",
-    "name": "Carnival Corporation",
-    "vol_30d": 49.43,
-    "sessions": 30,
-    "last_close": 29.8,
-    "as_of": "2026-12-09"
+    "last_close": 184.07,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DECK",
     "name": "Deckers Brands",
-    "vol_30d": 48.41,
+    "vol_30d": 50.35,
     "sessions": 30,
-    "last_close": 78.42,
-    "as_of": "2026-12-09"
+    "last_close": 74.63,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "CCL",
+    "name": "Carnival Corporation",
+    "vol_30d": 49.92,
+    "sessions": 30,
+    "last_close": 29.11,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "LEN",
     "name": "Lennar",
-    "vol_30d": 47.79,
+    "vol_30d": 49.14,
     "sessions": 30,
-    "last_close": 79.22,
-    "as_of": "2026-12-09"
+    "last_close": 75.84,
+    "as_of": "2026-12-10"
    }
   ],
   "Consumer Staples": [
    {
     "symbol": "DLTR",
     "name": "Dollar Tree",
-    "vol_30d": 60.08,
+    "vol_30d": 59.84,
     "sessions": 30,
-    "last_close": 145.84,
-    "as_of": "2026-12-09"
+    "last_close": 144.59,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "HRL",
     "name": "Hormel Foods",
-    "vol_30d": 47.82,
+    "vol_30d": 47.96,
     "sessions": 30,
-    "last_close": 19.41,
-    "as_of": "2026-12-09"
+    "last_close": 19.06,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "BG",
     "name": "Bunge Global",
-    "vol_30d": 42.39,
+    "vol_30d": 43.16,
     "sessions": 30,
-    "last_close": 88.12,
-    "as_of": "2026-12-09"
+    "last_close": 90.21,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "EL",
     "name": "Est\u00e9e Lauder Companies (The)",
-    "vol_30d": 40.52,
+    "vol_30d": 42.73,
     "sessions": 30,
-    "last_close": 112.42,
-    "as_of": "2026-12-09"
+    "last_close": 107.24,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "KDP",
     "name": "Keurig Dr Pepper",
-    "vol_30d": 40.41,
+    "vol_30d": 41.42,
     "sessions": 30,
-    "last_close": 34.18,
-    "as_of": "2026-12-09"
+    "last_close": 33.09,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DG",
     "name": "Dollar General",
-    "vol_30d": 40.27,
+    "vol_30d": 40.2,
     "sessions": 30,
-    "last_close": 134.67,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "MKC",
-    "name": "McCormick & Company",
-    "vol_30d": 37.43,
-    "sessions": 30,
-    "last_close": 48.17,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "SYY",
-    "name": "Sysco",
-    "vol_30d": 37.35,
-    "sessions": 30,
-    "last_close": 80.14,
-    "as_of": "2026-12-09"
+    "last_close": 134.83,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "TGT",
     "name": "Target Corporation",
-    "vol_30d": 36.15,
+    "vol_30d": 38.4,
     "sessions": 30,
-    "last_close": 171.77,
-    "as_of": "2026-12-09"
+    "last_close": 164.99,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "SYY",
+    "name": "Sysco",
+    "vol_30d": 37.5,
+    "sessions": 30,
+    "last_close": 79.15,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "MKC",
+    "name": "McCormick & Company",
+    "vol_30d": 36.3,
+    "sessions": 30,
+    "last_close": 48.12,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "TSN",
     "name": "Tyson Foods",
-    "vol_30d": 34.94,
+    "vol_30d": 34.83,
     "sessions": 30,
-    "last_close": 62.61,
-    "as_of": "2026-12-09"
+    "last_close": 63.29,
+    "as_of": "2026-12-10"
    }
   ],
   "Energy": [
    {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
-    "vol_30d": 52.57,
+    "vol_30d": 52.78,
     "sessions": 30,
-    "last_close": 274.65,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "BKR",
-    "name": "Baker Hughes",
-    "vol_30d": 45.85,
-    "sessions": 30,
-    "last_close": 48.72,
-    "as_of": "2026-12-09"
+    "last_close": 267.78,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "MPC",
     "name": "Marathon Petroleum",
-    "vol_30d": 45.15,
+    "vol_30d": 45.09,
     "sessions": 30,
-    "last_close": 365.9,
-    "as_of": "2026-12-09"
+    "last_close": 358.23,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "APA",
     "name": "APA Corporation",
-    "vol_30d": 44.04,
+    "vol_30d": 44.53,
     "sessions": 30,
-    "last_close": 44.89,
-    "as_of": "2026-12-09"
+    "last_close": 43.58,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "BKR",
+    "name": "Baker Hughes",
+    "vol_30d": 42.53,
+    "sessions": 30,
+    "last_close": 46.72,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DVN",
     "name": "Devon Energy",
-    "vol_30d": 42.48,
+    "vol_30d": 42.46,
     "sessions": 30,
-    "last_close": 43.45,
-    "as_of": "2026-12-09"
+    "last_close": 43.08,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "VLO",
     "name": "Valero Energy",
-    "vol_30d": 42.09,
+    "vol_30d": 42.07,
     "sessions": 30,
-    "last_close": 347.56,
-    "as_of": "2026-12-09"
+    "last_close": 345.05,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "TRGP",
     "name": "Targa Resources",
-    "vol_30d": 41.6,
+    "vol_30d": 41.8,
     "sessions": 30,
-    "last_close": 312.59,
-    "as_of": "2026-12-09"
+    "last_close": 307.6,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "WMB",
     "name": "Williams Companies",
-    "vol_30d": 37.9,
+    "vol_30d": 38.84,
     "sessions": 30,
-    "last_close": 73.34,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "PSX",
-    "name": "Phillips 66",
-    "vol_30d": 34.55,
-    "sessions": 30,
-    "last_close": 249.67,
-    "as_of": "2026-12-09"
+    "last_close": 71.18,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "FANG",
     "name": "Diamondback Energy",
-    "vol_30d": 34.42,
+    "vol_30d": 34.27,
     "sessions": 30,
-    "last_close": 182.25,
-    "as_of": "2026-12-09"
+    "last_close": 180.5,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "PSX",
+    "name": "Phillips 66",
+    "vol_30d": 34.1,
+    "sessions": 30,
+    "last_close": 246.03,
+    "as_of": "2026-12-10"
    }
   ],
   "Financials": [
    {
     "symbol": "COIN",
     "name": "Coinbase",
-    "vol_30d": 83.01,
+    "vol_30d": 84.09,
     "sessions": 30,
-    "last_close": 107.39,
-    "as_of": "2026-12-09"
+    "last_close": 100.59,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "FIS",
     "name": "Fidelity National Information Services",
-    "vol_30d": 82.68,
+    "vol_30d": 82.99,
     "sessions": 30,
-    "last_close": 24.7,
-    "as_of": "2026-12-09"
+    "last_close": 23.32,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
-    "vol_30d": 74.06,
+    "vol_30d": 75.89,
     "sessions": 30,
-    "last_close": 74.35,
-    "as_of": "2026-12-09"
+    "last_close": 69.2,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "GPN",
     "name": "Global Payments",
-    "vol_30d": 68.44,
+    "vol_30d": 71.01,
     "sessions": 30,
-    "last_close": 92.43,
-    "as_of": "2026-12-09"
+    "last_close": 86.48,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "XYZ",
     "name": "Block, Inc.",
-    "vol_30d": 63.73,
+    "vol_30d": 65.43,
     "sessions": 30,
-    "last_close": 77.52,
-    "as_of": "2026-12-09"
+    "last_close": 73.7,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "FISV",
     "name": "Fiserv",
-    "vol_30d": 58.44,
+    "vol_30d": 60.74,
     "sessions": 30,
-    "last_close": 51.58,
-    "as_of": "2026-12-09"
+    "last_close": 48.78,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "RKT",
     "name": "Rocket Companies",
-    "vol_30d": 58.11,
+    "vol_30d": 58.89,
     "sessions": 30,
-    "last_close": 15.43,
-    "as_of": "2026-12-09"
+    "last_close": 14.87,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "IBKR",
     "name": "Interactive Brokers",
-    "vol_30d": 55.29,
+    "vol_30d": 55.72,
     "sessions": 30,
-    "last_close": 79.73,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "IVZ",
-    "name": "Invesco",
-    "vol_30d": 47.62,
-    "sessions": 30,
-    "last_close": 29.0,
-    "as_of": "2026-12-09"
+    "last_close": 77.33,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "APO",
     "name": "Apollo Global Management",
-    "vol_30d": 47.31,
+    "vol_30d": 50.32,
     "sessions": 30,
-    "last_close": 119.11,
-    "as_of": "2026-12-09"
+    "last_close": 112.24,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "IVZ",
+    "name": "Invesco",
+    "vol_30d": 48.81,
+    "sessions": 30,
+    "last_close": 27.93,
+    "as_of": "2026-12-10"
    }
   ],
   "Health Care": [
    {
     "symbol": "MRNA",
     "name": "Moderna",
-    "vol_30d": 79.23,
+    "vol_30d": 80.44,
     "sessions": 30,
-    "last_close": 250.36,
-    "as_of": "2026-12-09"
+    "last_close": 238.7,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ILMN",
     "name": "Illumina, Inc.",
-    "vol_30d": 76.59,
+    "vol_30d": 76.44,
     "sessions": 30,
-    "last_close": 211.94,
-    "as_of": "2026-12-09"
+    "last_close": 201.6,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "IDXX",
     "name": "Idexx Laboratories",
-    "vol_30d": 70.25,
+    "vol_30d": 70.62,
     "sessions": 30,
-    "last_close": 719.47,
-    "as_of": "2026-12-09"
+    "last_close": 707.59,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DXCM",
     "name": "Dexcom",
-    "vol_30d": 64.66,
+    "vol_30d": 65.01,
     "sessions": 30,
-    "last_close": 77.86,
-    "as_of": "2026-12-09"
+    "last_close": 76.08,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "BIIB",
     "name": "Biogen",
-    "vol_30d": 63.31,
+    "vol_30d": 62.18,
     "sessions": 30,
-    "last_close": 302.15,
-    "as_of": "2026-12-09"
+    "last_close": 301.41,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CNC",
     "name": "Centene Corporation",
-    "vol_30d": 58.76,
+    "vol_30d": 59.41,
     "sessions": 30,
-    "last_close": 64.36,
-    "as_of": "2026-12-09"
+    "last_close": 61.85,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CRL",
     "name": "Charles River Laboratories",
-    "vol_30d": 58.58,
+    "vol_30d": 58.16,
     "sessions": 30,
-    "last_close": 341.34,
-    "as_of": "2026-12-09"
+    "last_close": 327.65,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "HUM",
     "name": "Humana",
-    "vol_30d": 52.99,
+    "vol_30d": 52.93,
     "sessions": 30,
-    "last_close": 424.0,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "UHS",
-    "name": "Universal Health Services",
-    "vol_30d": 50.47,
-    "sessions": 30,
-    "last_close": 175.67,
-    "as_of": "2026-12-09"
+    "last_close": 425.25,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ZBH",
     "name": "Zimmer Biomet",
+    "vol_30d": 50.64,
+    "sessions": 30,
+    "last_close": 104.57,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "REGN",
+    "name": "Regeneron Pharmaceuticals",
     "vol_30d": 49.99,
     "sessions": 30,
-    "last_close": 107.11,
-    "as_of": "2026-12-09"
+    "last_close": 1035.6,
+    "as_of": "2026-12-10"
    }
   ],
   "Industrials": [
    {
     "symbol": "BE",
     "name": "Bloom Energy",
-    "vol_30d": 144.22,
+    "vol_30d": 144.92,
     "sessions": 30,
-    "last_close": 193.59,
-    "as_of": "2026-12-09"
+    "last_close": 180.31,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "VRT",
     "name": "Vertiv",
-    "vol_30d": 113.51,
+    "vol_30d": 104.05,
     "sessions": 30,
-    "last_close": 185.03,
-    "as_of": "2026-12-09"
+    "last_close": 170.46,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "FIX",
     "name": "Comfort Systems USA",
-    "vol_30d": 92.96,
+    "vol_30d": 93.94,
     "sessions": 30,
-    "last_close": 1159.88,
-    "as_of": "2026-12-09"
+    "last_close": 1078.59,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "PWR",
     "name": "Quanta Services",
-    "vol_30d": 84.84,
+    "vol_30d": 86.14,
     "sessions": 30,
-    "last_close": 640.31,
-    "as_of": "2026-12-09"
+    "last_close": 598.57,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "AXON",
     "name": "Axon Enterprise",
-    "vol_30d": 80.51,
+    "vol_30d": 82.36,
     "sessions": 30,
-    "last_close": 409.9,
-    "as_of": "2026-12-09"
+    "last_close": 385.31,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "GNRC",
     "name": "Generac",
-    "vol_30d": 75.32,
+    "vol_30d": 78.89,
     "sessions": 30,
-    "last_close": 221.83,
-    "as_of": "2026-12-09"
+    "last_close": 203.26,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "GEV",
     "name": "GE Vernova",
-    "vol_30d": 72.37,
+    "vol_30d": 74.47,
     "sessions": 30,
-    "last_close": 741.49,
-    "as_of": "2026-12-09"
+    "last_close": 691.76,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ETN",
     "name": "Eaton Corporation",
-    "vol_30d": 68.0,
+    "vol_30d": 68.8,
     "sessions": 30,
-    "last_close": 336.56,
-    "as_of": "2026-12-09"
+    "last_close": 319.93,
+    "as_of": "2026-12-10"
    },
    {
-    "symbol": "FDXF",
-    "name": "FedEx Freight",
-    "vol_30d": 60.09,
+    "symbol": "URI",
+    "name": "United Rentals",
+    "vol_30d": 63.09,
     "sessions": 30,
-    "last_close": 123.12,
-    "as_of": "2026-12-09"
+    "last_close": 1048.8199,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CAT",
     "name": "Caterpillar Inc.",
-    "vol_30d": 58.91,
+    "vol_30d": 62.37,
     "sessions": 30,
-    "last_close": 574.87,
-    "as_of": "2026-12-09"
+    "last_close": 530.2,
+    "as_of": "2026-12-10"
    }
   ],
   "Information Technology": [
    {
     "symbol": "SNDK",
     "name": "Sandisk",
-    "vol_30d": 143.3,
+    "vol_30d": 142.05,
     "sessions": 30,
-    "last_close": 93.42,
-    "as_of": "2026-12-09"
+    "last_close": 85.43,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "LITE",
     "name": "Lumentum",
-    "vol_30d": 134.95,
+    "vol_30d": 134.05,
     "sessions": 30,
-    "last_close": 582.62,
-    "as_of": "2026-12-09"
+    "last_close": 552.6,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "COHR",
     "name": "Coherent Corp.",
-    "vol_30d": 132.77,
+    "vol_30d": 132.76,
     "sessions": 30,
-    "last_close": 240.76,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "MU",
-    "name": "Micron Technology",
-    "vol_30d": 125.77,
-    "sessions": 30,
-    "last_close": 739.08,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "MRVL",
-    "name": "Marvell Technology",
-    "vol_30d": 125.09,
-    "sessions": 30,
-    "last_close": 153.88,
-    "as_of": "2026-12-09"
+    "last_close": 239.19,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "INTC",
     "name": "Intel",
-    "vol_30d": 124.61,
+    "vol_30d": 125.46,
     "sessions": 30,
-    "last_close": 57.55,
-    "as_of": "2026-12-09"
+    "last_close": 53.28,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "MRVL",
+    "name": "Marvell Technology",
+    "vol_30d": 124.97,
+    "sessions": 30,
+    "last_close": 145.17,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology",
+    "vol_30d": 124.7,
+    "sessions": 30,
+    "last_close": 709.77,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DELL",
     "name": "Dell Technologies",
-    "vol_30d": 121.24,
+    "vol_30d": 122.43,
     "sessions": 30,
-    "last_close": 354.01,
-    "as_of": "2026-12-09"
+    "last_close": 329.99,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices",
-    "vol_30d": 119.35,
+    "vol_30d": 120.19,
     "sessions": 30,
-    "last_close": 437.85,
-    "as_of": "2026-12-09"
+    "last_close": 407.45,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NVDA",
     "name": "Nvidia",
-    "vol_30d": 115.81,
+    "vol_30d": 116.4,
     "sessions": 30,
-    "last_close": 132.82,
-    "as_of": "2026-12-09"
+    "last_close": 125.57,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CIEN",
     "name": "Ciena",
-    "vol_30d": 111.94,
+    "vol_30d": 115.55,
     "sessions": 30,
-    "last_close": 264.25,
-    "as_of": "2026-12-09"
+    "last_close": 233.57,
+    "as_of": "2026-12-10"
    }
   ],
   "Materials": [
    {
     "symbol": "MOS",
     "name": "Mosaic Company (The)",
-    "vol_30d": 70.06,
+    "vol_30d": 69.86,
     "sessions": 30,
-    "last_close": 21.07,
-    "as_of": "2026-12-09"
+    "last_close": 20.69,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
-    "vol_30d": 61.45,
+    "vol_30d": 62.38,
     "sessions": 30,
-    "last_close": 53.89,
-    "as_of": "2026-12-09"
+    "last_close": 51.36,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NEM",
     "name": "Newmont",
-    "vol_30d": 58.12,
+    "vol_30d": 60.79,
     "sessions": 30,
-    "last_close": 114.58,
-    "as_of": "2026-12-09"
+    "last_close": 107.53,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "IP",
     "name": "International Paper",
-    "vol_30d": 52.52,
+    "vol_30d": 53.58,
     "sessions": 30,
-    "last_close": 31.21,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "SW",
-    "name": "Smurfit Westrock",
-    "vol_30d": 44.31,
-    "sessions": 30,
-    "last_close": 41.16,
-    "as_of": "2026-12-09"
+    "last_close": 29.52,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CRH",
     "name": "CRH plc",
-    "vol_30d": 44.3,
+    "vol_30d": 48.65,
     "sessions": 30,
-    "last_close": 95.81,
-    "as_of": "2026-12-09"
+    "last_close": 89.52,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "SW",
+    "name": "Smurfit Westrock",
+    "vol_30d": 47.16,
+    "sessions": 30,
+    "last_close": 38.04,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "STLD",
     "name": "Steel Dynamics",
-    "vol_30d": 44.15,
+    "vol_30d": 46.33,
     "sessions": 30,
-    "last_close": 225.17,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "ALB",
-    "name": "Albemarle Corporation",
-    "vol_30d": 43.0,
-    "sessions": 30,
-    "last_close": 81.84,
-    "as_of": "2026-12-09"
+    "last_close": 212.94,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "NUE",
     "name": "Nucor",
-    "vol_30d": 41.98,
+    "vol_30d": 44.36,
     "sessions": 30,
-    "last_close": 266.22,
-    "as_of": "2026-12-09"
+    "last_close": 252.93,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "ALB",
+    "name": "Albemarle Corporation",
+    "vol_30d": 44.29,
+    "sessions": 30,
+    "last_close": 78.16,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "SHW",
     "name": "Sherwin-Williams",
-    "vol_30d": 37.81,
+    "vol_30d": 39.51,
     "sessions": 30,
-    "last_close": 359.14,
-    "as_of": "2026-12-09"
+    "last_close": 344.7,
+    "as_of": "2026-12-10"
    }
   ],
   "Real Estate": [
    {
     "symbol": "CSGP",
     "name": "CoStar Group",
-    "vol_30d": 68.65,
+    "vol_30d": 55.89,
     "sessions": 30,
-    "last_close": 33.68,
-    "as_of": "2026-12-09"
+    "last_close": 32.17,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ARE",
     "name": "Alexandria Real Estate Equities",
-    "vol_30d": 50.54,
+    "vol_30d": 50.37,
     "sessions": 30,
-    "last_close": 38.14,
-    "as_of": "2026-12-09"
+    "last_close": 37.45,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "IRM",
     "name": "Iron Mountain",
-    "vol_30d": 45.76,
+    "vol_30d": 47.19,
     "sessions": 30,
-    "last_close": 106.7,
-    "as_of": "2026-12-09"
+    "last_close": 102.16,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "DLR",
     "name": "Digital Realty",
-    "vol_30d": 37.55,
+    "vol_30d": 40.2,
     "sessions": 30,
-    "last_close": 170.56,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "EQIX",
-    "name": "Equinix",
-    "vol_30d": 36.09,
-    "sessions": 30,
-    "last_close": 1015.58,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "SBAC",
-    "name": "SBA Communications",
-    "vol_30d": 35.91,
-    "sessions": 30,
-    "last_close": 185.39,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "WY",
-    "name": "Weyerhaeuser",
-    "vol_30d": 35.52,
-    "sessions": 30,
-    "last_close": 20.64,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "CCI",
-    "name": "Crown Castle",
-    "vol_30d": 34.34,
-    "sessions": 30,
-    "last_close": 87.26,
-    "as_of": "2026-12-09"
+    "last_close": 161.8,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CBRE",
     "name": "CBRE Group",
-    "vol_30d": 34.0,
+    "vol_30d": 38.05,
     "sessions": 30,
-    "last_close": 140.47,
-    "as_of": "2026-12-09"
+    "last_close": 132.66,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "EQIX",
+    "name": "Equinix",
+    "vol_30d": 37.6,
+    "sessions": 30,
+    "last_close": 978.38,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "WY",
+    "name": "Weyerhaeuser",
+    "vol_30d": 36.92,
+    "sessions": 30,
+    "last_close": 19.93,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "SBAC",
+    "name": "SBA Communications",
+    "vol_30d": 36.86,
+    "sessions": 30,
+    "last_close": 180.14,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "CCI",
+    "name": "Crown Castle",
+    "vol_30d": 34.52,
+    "sessions": 30,
+    "last_close": 86.18,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "BXP",
     "name": "BXP, Inc.",
-    "vol_30d": 29.86,
+    "vol_30d": 30.2,
     "sessions": 30,
-    "last_close": 63.26,
-    "as_of": "2026-12-09"
+    "last_close": 62.21,
+    "as_of": "2026-12-10"
    }
   ],
   "Utilities": [
    {
     "symbol": "NRG",
     "name": "NRG Energy",
-    "vol_30d": 79.06,
+    "vol_30d": 79.57,
     "sessions": 30,
-    "last_close": 101.45,
-    "as_of": "2026-12-09"
+    "last_close": 98.23,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "VST",
     "name": "Vistra Corp.",
-    "vol_30d": 73.81,
+    "vol_30d": 74.28,
     "sessions": 30,
-    "last_close": 137.04,
-    "as_of": "2026-12-09"
+    "last_close": 131.62,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "CEG",
     "name": "Constellation Energy",
-    "vol_30d": 61.2,
+    "vol_30d": 62.1,
     "sessions": 30,
-    "last_close": 242.32,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "NEE",
-    "name": "NextEra Energy",
-    "vol_30d": 21.4,
-    "sessions": 30,
-    "last_close": 84.91,
-    "as_of": "2026-12-09"
+    "last_close": 233.16,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "SRE",
     "name": "Sempra",
-    "vol_30d": 21.22,
+    "vol_30d": 24.04,
     "sessions": 30,
-    "last_close": 82.18,
-    "as_of": "2026-12-09"
+    "last_close": 78.89,
+    "as_of": "2026-12-10"
    },
    {
-    "symbol": "AWK",
-    "name": "American Water Works",
-    "vol_30d": 21.21,
+    "symbol": "NEE",
+    "name": "NextEra Energy",
+    "vol_30d": 22.56,
     "sessions": 30,
-    "last_close": 157.17,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "D",
-    "name": "Dominion Energy",
-    "vol_30d": 20.82,
-    "sessions": 30,
-    "last_close": 67.25,
-    "as_of": "2026-12-09"
-   },
-   {
-    "symbol": "CNP",
-    "name": "CenterPoint Energy",
-    "vol_30d": 20.61,
-    "sessions": 30,
-    "last_close": 41.73,
-    "as_of": "2026-12-09"
+    "last_close": 82.43,
+    "as_of": "2026-12-10"
    },
    {
     "symbol": "ETR",
     "name": "Entergy",
-    "vol_30d": 20.55,
+    "vol_30d": 21.6,
     "sessions": 30,
-    "last_close": 107.02,
-    "as_of": "2026-12-09"
+    "last_close": 104.49,
+    "as_of": "2026-12-10"
    },
    {
-    "symbol": "PNW",
-    "name": "Pinnacle West Capital",
-    "vol_30d": 20.31,
+    "symbol": "D",
+    "name": "Dominion Energy",
+    "vol_30d": 21.42,
     "sessions": 30,
-    "last_close": 101.56,
-    "as_of": "2026-12-09"
+    "last_close": 65.67,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "PCG",
+    "name": "PG&E Corporation",
+    "vol_30d": 20.9,
+    "sessions": 30,
+    "last_close": 14.0,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "AWK",
+    "name": "American Water Works",
+    "vol_30d": 20.86,
+    "sessions": 30,
+    "last_close": 158.11,
+    "as_of": "2026-12-10"
+   },
+   {
+    "symbol": "CNP",
+    "name": "CenterPoint Energy",
+    "vol_30d": 20.84,
+    "sessions": 30,
+    "last_close": 41.15,
+    "as_of": "2026-12-10"
    }
   ]
  },

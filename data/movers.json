@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-10T14:25:32Z",
+ "updated": "2026-12-11T14:59:46Z",
  "coverage": 501,
  "gainers": [
   {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "sector": "Information Technology",
-   "close": 739.08,
-   "pct": 11.11
+   "symbol": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "close": 6.93,
+   "pct": 7.44
   },
   {
-   "symbol": "SNPS",
-   "name": "Synopsys",
-   "sector": "Information Technology",
-   "close": 457.33,
-   "pct": 8.94
-  },
-  {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "sector": "Financials",
-   "close": 107.39,
-   "pct": 8.84
-  },
-  {
-   "symbol": "HOOD",
-   "name": "Robinhood Markets",
-   "sector": "Financials",
-   "close": 74.35,
-   "pct": 7.16
-  },
-  {
-   "symbol": "CMG",
-   "name": "Chipotle Mexican Grill",
-   "sector": "Consumer Discretionary",
-   "close": 40.8,
-   "pct": 6.95
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Supermicro",
-   "sector": "Information Technology",
-   "close": 23.87,
-   "pct": 6.85
-  },
-  {
-   "symbol": "TDG",
-   "name": "TransDigm Group",
+   "symbol": "CPRT",
+   "name": "Copart",
    "sector": "Industrials",
-   "close": 1277.99,
-   "pct": 5.8
+   "close": 31.95,
+   "pct": 4.48
   },
   {
-   "symbol": "WDC",
-   "name": "Western Digital",
-   "sector": "Information Technology",
-   "close": 315.12,
-   "pct": 5.56
-  },
-  {
-   "symbol": "UAL",
-   "name": "United Airlines Holdings",
-   "sector": "Industrials",
-   "close": 106.32,
-   "pct": 5.2
-  },
-  {
-   "symbol": "NCLH",
-   "name": "Norwegian Cruise Line Holdings",
+   "symbol": "AZO",
+   "name": "AutoZone",
    "sector": "Consumer Discretionary",
-   "close": 19.07,
-   "pct": 5.07
+   "close": 3162.05,
+   "pct": 2.65
+  },
+  {
+   "symbol": "BG",
+   "name": "Bunge Global",
+   "sector": "Consumer Staples",
+   "close": 90.21,
+   "pct": 2.37
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "close": 322.66,
+   "pct": 1.99
+  },
+  {
+   "symbol": "KHC",
+   "name": "Kraft Heinz",
+   "sector": "Consumer Staples",
+   "close": 25.0,
+   "pct": 1.5
+  },
+  {
+   "symbol": "UHS",
+   "name": "Universal Health Services",
+   "sector": "Health Care",
+   "close": 178.3,
+   "pct": 1.5
+  },
+  {
+   "symbol": "VRSK",
+   "name": "Verisk Analytics",
+   "sector": "Industrials",
+   "close": 211.29,
+   "pct": 1.31
+  },
+  {
+   "symbol": "WST",
+   "name": "West Pharmaceutical Services",
+   "sector": "Health Care",
+   "close": 365.01,
+   "pct": 1.28
+  },
+  {
+   "symbol": "TSN",
+   "name": "Tyson Foods",
+   "sector": "Consumer Staples",
+   "close": 63.29,
+   "pct": 1.09
   }
  ],
  "losers": [
   {
-   "symbol": "OKTA",
-   "name": "Okta, Inc.",
+   "symbol": "CIEN",
+   "name": "Ciena",
    "sector": "Information Technology",
-   "close": 208.56,
-   "pct": -6.67
+   "close": 233.57,
+   "pct": -11.61
   },
   {
-   "symbol": "NTRS",
-   "name": "Northern Trust",
+   "symbol": "URI",
+   "name": "United Rentals",
+   "sector": "Industrials",
+   "close": 1048.8199,
+   "pct": -10.24
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "close": 296.9,
+   "pct": -8.92
+  },
+  {
+   "symbol": "PFG",
+   "name": "Principal Financial Group",
    "sector": "Financials",
-   "close": 158.29,
-   "pct": -6.49
+   "close": 98.11,
+   "pct": -8.71
   },
   {
-   "symbol": "ADBE",
-   "name": "Adobe Inc.",
+   "symbol": "SNDK",
+   "name": "Sandisk",
    "sector": "Information Technology",
-   "close": 208.1,
-   "pct": -5.66
+   "close": 85.43,
+   "pct": -8.55
   },
   {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "sector": "Information Technology",
-   "close": 175.81,
-   "pct": -4.74
+   "symbol": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "close": 203.26,
+   "pct": -8.37
   },
   {
-   "symbol": "CRM",
-   "name": "Salesforce",
-   "sector": "Information Technology",
-   "close": 174.77,
-   "pct": -4.7
+   "symbol": "VRT",
+   "name": "Vertiv",
+   "sector": "Industrials",
+   "close": 170.46,
+   "pct": -7.87
   },
   {
-   "symbol": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "Consumer Discretionary",
-   "close": 349.02,
-   "pct": -4.3
+   "symbol": "CAT",
+   "name": "Caterpillar Inc.",
+   "sector": "Industrials",
+   "close": 530.2,
+   "pct": -7.77
   },
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
-   "sector": "Information Technology",
-   "close": 246.37,
-   "pct": -4.22
+   "symbol": "SW",
+   "name": "Smurfit Westrock",
+   "sector": "Materials",
+   "close": 38.04,
+   "pct": -7.58
   },
   {
-   "symbol": "MSFT",
-   "name": "Microsoft",
-   "sector": "Information Technology",
-   "close": 457.89,
-   "pct": -3.98
-  },
-  {
-   "symbol": "ACN",
-   "name": "Accenture",
-   "sector": "Information Technology",
-   "close": 243.7,
-   "pct": -3.27
-  },
-  {
-   "symbol": "PANW",
-   "name": "Palo Alto Networks",
-   "sector": "Information Technology",
-   "close": 455.87,
-   "pct": -3.23
+   "symbol": "MET",
+   "name": "MetLife",
+   "sector": "Financials",
+   "close": 91.56,
+   "pct": -7.56
   }
  ]
 }

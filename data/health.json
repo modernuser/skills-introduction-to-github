@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11T07:04:31Z",
+ "generated": "2026-12-11T10:56:24Z",
  "market": {
-  "session": "closed",
-  "label": "Closed",
-  "now_et": "2026-12-11 02:04 EST",
-  "next": "pre-market open",
-  "next_at_et": "2026-12-11 04:00 EST",
-  "minutes_to_next": 115,
+  "session": "pre",
+  "label": "Pre-market",
+  "now_et": "2026-12-11 05:56 EST",
+  "next": "regular open",
+  "next_at_et": "2026-12-11 09:30 EST",
+  "minutes_to_next": 213,
   "last_close_et": "2026-12-10 16:00 EST",
-  "max_expected_age_hours": 100
+  "max_expected_age_hours": 20
  },
  "duration_ms": 12,
  "source_errors": [],
@@ -20,7 +20,7 @@
  "files": {
   "quotes": {
    "present": true,
-   "updated": "2026-12-11T07:04:22Z",
+   "updated": "2026-12-11T10:56:11Z",
    "records": 35,
    "newest_record_age_days": 1,
    "sessions_behind_last_close": 0,
@@ -29,7 +29,7 @@
   "news": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-11T07:04:25Z",
+   "updated": "2026-12-11T10:56:14Z",
    "records": 13
   },
   "movers": {
@@ -53,7 +53,7 @@
   "extended": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-10T14:25:25Z",
+   "updated": "2026-12-11T10:56:14Z",
    "records": 0
   },
   "sector_depth": {

@@ -1,8 +1,20 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-10",
  "symbols": [
-  "AVGO",
+  "AAPL",
+  "AMD",
+  "GE",
   "GOOGL",
-  "XOM"
+  "INTC",
+  "JPM",
+  "MU",
+  "NVDA",
+  "QQQ",
+  "SNDK",
+  "SOXL",
+  "SOXX",
+  "STX",
+  "TSM",
+  "WDC"
  ]
 }

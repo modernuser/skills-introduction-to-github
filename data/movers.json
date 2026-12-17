@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-15T19:30:11Z",
- "coverage": 501,
+ "updated": "2026-12-17T05:47:57Z",
+ "coverage": 500,
  "gainers": [
   {
-   "symbol": "SKYD",
-   "name": "Skydance",
-   "sector": "Communication Services",
-   "close": 7.86,
-   "pct": 11.33
-  },
-  {
-   "symbol": "ORCL",
-   "name": "Oracle Corporation",
+   "symbol": "JBL",
+   "name": "Jabil",
    "sector": "Information Technology",
-   "close": 107.57,
-   "pct": 10.69
+   "close": 287.42,
+   "pct": 20.39
   },
   {
-   "symbol": "DDOG",
-   "name": "Datadog",
+   "symbol": "P",
+   "name": "Everpure",
    "sector": "Information Technology",
-   "close": 181.45,
-   "pct": 9.74
+   "close": 121.16,
+   "pct": 11.68
   },
   {
-   "symbol": "WDC",
-   "name": "Western Digital",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
    "sector": "Information Technology",
-   "close": 330.09,
-   "pct": 8.62
+   "close": 454.45,
+   "pct": 11.14
   },
   {
-   "symbol": "PCG",
-   "name": "PG&E Corporation",
-   "sector": "Utilities",
-   "close": 14.715,
-   "pct": 8.28
+   "symbol": "FFIV",
+   "name": "F5, Inc.",
+   "sector": "Information Technology",
+   "close": 436.95,
+   "pct": 9.95
   },
   {
-   "symbol": "CEG",
-   "name": "Constellation Energy",
-   "sector": "Utilities",
-   "close": 242.7993,
-   "pct": 7.47
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "close": 81.51,
+   "pct": 9.47
   },
   {
-   "symbol": "NRG",
-   "name": "NRG Energy",
-   "sector": "Utilities",
-   "close": 103.58,
-   "pct": 7.04
+   "symbol": "CIEN",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "close": 279.42,
+   "pct": 9.39
   },
   {
-   "symbol": "ILMN",
-   "name": "Illumina, Inc.",
-   "sector": "Health Care",
-   "close": 210.365,
-   "pct": 5.9
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "close": 92.01,
+   "pct": 8.39
   },
   {
-   "symbol": "GEV",
-   "name": "GE Vernova",
-   "sector": "Industrials",
-   "close": 723.7,
-   "pct": 5.66
+   "symbol": "SMCI",
+   "name": "Supermicro",
+   "sector": "Information Technology",
+   "close": 23.04,
+   "pct": 8.02
   },
   {
-   "symbol": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "Consumer Discretionary",
-   "close": 368.2425,
-   "pct": 5.46
+   "symbol": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "close": 322.7,
+   "pct": 7.18
+  },
+  {
+   "symbol": "FICO",
+   "name": "Fair Isaac",
+   "sector": "Information Technology",
+   "close": 658.01,
+   "pct": 6.97
   }
  ],
  "losers": [
   {
-   "symbol": "TTWO",
-   "name": "Take-Two Interactive",
-   "sector": "Communication Services",
-   "close": 207.25,
-   "pct": -10.65
-  },
-  {
-   "symbol": "BMY",
-   "name": "Bristol Myers Squibb",
-   "sector": "Health Care",
-   "close": 53.549,
-   "pct": -10.6
-  },
-  {
-   "symbol": "EXPE",
-   "name": "Expedia Group",
+   "symbol": "LVS",
+   "name": "Las Vegas Sands",
    "sector": "Consumer Discretionary",
-   "close": 232.69,
-   "pct": -9.17
+   "close": 34.24,
+   "pct": -7.68
   },
   {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "sector": "Financials",
-   "close": 90.69,
-   "pct": -7.01
+   "symbol": "HSY",
+   "name": "Hershey Company (The)",
+   "sector": "Consumer Staples",
+   "close": 167.28,
+   "pct": -5.05
+  },
+  {
+   "symbol": "PFE",
+   "name": "Pfizer",
+   "sector": "Health Care",
+   "close": 25.5,
+   "pct": -4.83
+  },
+  {
+   "symbol": "NOC",
+   "name": "Northrop Grumman",
+   "sector": "Industrials",
+   "close": 544.36,
+   "pct": -4.8
+  },
+  {
+   "symbol": "TXT",
+   "name": "Textron",
+   "sector": "Industrials",
+   "close": 76.49,
+   "pct": -4.78
   },
   {
    "symbol": "CMG",
    "name": "Chipotle Mexican Grill",
    "sector": "Consumer Discretionary",
-   "close": 37.23,
-   "pct": -6.95
+   "close": 35.46,
+   "pct": -4.75
   },
   {
-   "symbol": "LEN",
-   "name": "Lennar",
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "close": 86.57,
+   "pct": -4.54
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "sector": "Industrials",
+   "close": 320.2,
+   "pct": -4.27
+  },
+  {
+   "symbol": "UAL",
+   "name": "United Airlines Holdings",
+   "sector": "Industrials",
+   "close": 104.75,
+   "pct": -4.15
+  },
+  {
+   "symbol": "GPC",
+   "name": "Genuine Parts Company",
    "sector": "Consumer Discretionary",
-   "close": 71.195,
-   "pct": -6.21
-  },
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "sector": "Communication Services",
-   "close": 58.205,
-   "pct": -5.95
-  },
-  {
-   "symbol": "GILD",
-   "name": "Gilead Sciences",
-   "sector": "Health Care",
-   "close": 156.435,
-   "pct": -5.89
-  },
-  {
-   "symbol": "MRNA",
-   "name": "Moderna",
-   "sector": "Health Care",
-   "close": 221.39,
-   "pct": -5.84
-  },
-  {
-   "symbol": "BBY",
-   "name": "Best Buy",
-   "sector": "Consumer Discretionary",
-   "close": 91.85,
-   "pct": -5.83
+   "close": 112.59,
+   "pct": -4.07
   }
  ]
 }

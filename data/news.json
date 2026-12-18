@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-18T00:45:01Z",
+ "updated": "2026-12-18T05:16:42Z",
  "news": {
   "NVDA": [
    {
-    "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-    "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 00:39:56 +0000"
+    "title": "Chamath Palihapitiya Warns AI \u2018Downward Spiral\u2019 Risks Recession \u2014 But Nvidia\u2019s Chip Demand Defies Dot-Com Fears",
+    "link": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:51:13 +0000"
    },
    {
-    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 00:29:22 +0000"
+    "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan \u2014 NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-puts-finishing-touches-on-chip-rental-plan/cNdd9nxRaPI?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:22:54 +0000"
    },
    {
-    "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here\u2019s Which One I\u2019d Buy.",
-    "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 00:26:01 +0000"
+    "title": "Morgan Stanley rethinks Nvidia stock after key filing",
+    "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-rethinks-nvidia-stock-after-key-filing?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:17:00 +0000"
    }
   ],
   "AMD": [
    {
-    "title": "Could Nvidia be 'dead money' for a while?",
-    "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 18:12:34 +0000"
+    "title": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:20:16 +0000"
+   },
+   {
+    "title": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:38:55 +0000"
    },
    {
     "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
     "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
     "pubDate": "Thu, 17 Dec 2026 22:44:01 +0000"
-   },
-   {
-    "title": "NVDA vs AMD: valuation comparison after NVDA\u2019s 37% pullback",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 20:15:28 +0000"
    }
   ],
   "AVGO": [
@@ -42,14 +42,14 @@
     "pubDate": "Thu, 17 Dec 2026 18:12:34 +0000"
    },
    {
+    "title": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-denies-plans-for-broadcom-chip-changes-spacex-story?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:33:00 +0000"
+   },
+   {
     "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
     "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?.tsrc=rss",
     "pubDate": "Thu, 17 Dec 2026 21:20:02 +0000"
-   },
-   {
-    "title": "Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report \u201cNot true\u201d",
-    "link": "https://www.tikr.com/blog/broadcom-soars-7-in-chip-rally-as-musk-calls-spacex-chip-report-not-true?ref=yahoofinance&tlnk=yf-261217-cmc9cf23&.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 19:05:28 +0000"
    }
   ],
   "TSM": [
@@ -88,22 +88,27 @@
   ],
   "MU": [
    {
-    "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-    "link": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html?.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 22:09:24 +0000"
+    "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-dow-futures-decline-overnight-after-market-rally-on-tech-led-rebound-bb-mu-nke-mrna-in-focus/cNddOtERaP9?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 05:05:16 +0000"
    },
    {
-    "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-    "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 00:39:56 +0000"
+    "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+    "link": "https://www.fool.com/investing/2026/12/17/micron-is-down-on-earnings-should-you-buy-the-dip/?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:38:55 +0000"
    },
    {
-    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 00:29:22 +0000"
+    "title": "Asia stocks rise tracking Wall St rally;\u00a0BOJ hikes rates to 31-yr high",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-tracking-wall-041215199.html?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 04:12:15 +0000"
    }
   ],
   "SNDK": [
+   {
+    "title": "SanDisk (SNDK) Cleared Its Entire Debt in Eighteen Months. NAND Prices Did It.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-cleared-entire-debt-013824945.html?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:38:24 +0000"
+   },
    {
     "title": "Sandisk Sinks 7% After Hours as Micron Slides Despite 366% Revenue Surge",
     "link": "https://www.tikr.com/blog/sandisk-sinks-5-after-hours-as-micron-slides-despite-366-revenue-surge?ref=yahoofinance&tlnk=yf-261217-6p5crfgr&.tsrc=rss",
@@ -113,14 +118,14 @@
     "title": "What Is Driving Sandisk (SNDK) Higher On Renewed US China Chip Talks?",
     "link": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html?.tsrc=rss",
     "pubDate": "Thu, 17 Dec 2026 22:11:53 +0000"
-   },
-   {
-    "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron\u2019s Report",
-    "link": "https://247wallst.com/investing/2026/12/17/sandisk-rises-6-despite-wells-fargo-slashing-its-price-target-to-100-from-163-as-memory-stocks-rally-ahead-of-microns-report/?.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 19:06:56 +0000"
    }
   ],
   "WDC": [
+   {
+    "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/17/micron-technology-vs-western-digital-which-stock-is-a-better-buy/?.tsrc=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:01:36 +0000"
+   },
    {
     "title": "Western Digital Stocks Climb 6.42% as Hard Drive Makers Rebound With Memory",
     "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-climb-6-175634036.html?.tsrc=rss",
@@ -130,11 +135,6 @@
     "title": "New Supply Deals Run to \u201c2031 and Beyond\u201d, Says Micron\u2019s CEO. Western Digital Is Hearing 2031 Too",
     "link": "https://www.tikr.com/blog/new-supply-deals-run-to-2031-and-beyond-says-microns-ceo-western-digital-is-hearing-2031-too?ref=yahoofinance&tlnk=yf-261217-7r9hgcjr&.tsrc=rss",
     "pubDate": "Thu, 17 Dec 2026 16:42:37 +0000"
-   },
-   {
-    "title": "Why Did Western Digital Stock Jump?",
-    "link": "https://www.trefis.com/stock/wdc/articles/635886/why-did-western-digital-stock-jump/2026-12-17?.tsrc=rss",
-    "pubDate": "Thu, 17 Dec 2026 13:50:40 +0000"
    }
   ],
   "STX": [

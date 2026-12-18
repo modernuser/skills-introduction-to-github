@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:44:59Z",
+ "updated": "2026-12-18T05:16:41Z",
  "significant_pct": 3.0,
  "quotes": [
   {
@@ -275,14 +275,15 @@
   {
    "symbol": "SNDK",
    "name": "SanDisk",
-   "date": "2026-12-17",
-   "close": 96.55,
-   "d1": 4.93,
-   "w1": 13.02,
-   "m1": -3.12,
+   "date": "2026-12-16",
+   "close": 92.01,
+   "d1": 11.87,
+   "w1": -1.51,
+   "m1": -9.03,
    "significant": true,
    "source": "yahoo-fallback",
    "recent": [
+    129.675,
     100.8037,
     104.3825,
     110.8138,
@@ -311,8 +312,7 @@
     85.59,
     86.2,
     82.25,
-    92.01,
-    96.55
+    92.01
    ],
    "hi52": 291.875,
    "lo52": 25.8538
@@ -726,11 +726,11 @@
   {
    "symbol": "XLC",
    "name": "Communication Services",
-   "date": "2026-12-17",
-   "close": 111.12,
-   "d1": 2.13,
-   "w1": 1.45,
-   "m1": 5.57,
+   "date": "2026-12-16",
+   "close": 108.8,
+   "d1": 0.73,
+   "w1": -2.28,
+   "m1": 1.85,
    "significant": false,
    "source": "yahoo-fallback"
   },
@@ -814,11 +814,11 @@
   {
    "symbol": "XLRE",
    "name": "Real Estate",
-   "date": "2026-12-17",
-   "close": 44.21,
-   "d1": 1.03,
-   "w1": 1.94,
-   "m1": 1.42,
+   "date": "2026-12-16",
+   "close": 43.76,
+   "d1": 0.57,
+   "w1": -1.0,
+   "m1": -1.11,
    "significant": false,
    "source": "yahoo-fallback"
   },

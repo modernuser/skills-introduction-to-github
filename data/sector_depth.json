@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:34:28Z",
+ "generated": "2026-12-18T01:34:17Z",
  "method": "annualised stdev of the last 30 daily returns",
  "note": "Volatility measures how violently these prices have already moved, in both directions. Risk measure, not a forecast and not a recommendation.",
  "window_sessions": 30,

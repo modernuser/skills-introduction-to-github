@@ -1,41 +1,46 @@
 {
- "updated": "2026-12-20T01:03:17Z",
+ "updated": "2026-12-20T18:31:02Z",
  "news": {
   "NVDA": [
    {
-    "title": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
-    "pubDate": "Sun, 20 Dec 2026 00:25:00 +0000"
+    "title": "Senate passes chip export control legislation, sends package to House",
+    "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 16:22:20 +0000"
    },
    {
-    "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
-    "link": "https://www.fool.com/investing/2026/12/19/semiconductor-stocks-are-historically-cheap-here-are-the-top-5-to-buy-for-2027-according-to-select-wall-street-analysts/?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 23:50:01 +0000"
+    "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+    "link": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 17:50:01 +0000"
    },
    {
-    "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-    "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 23:05:01 +0000"
+    "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+    "link": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 17:20:01 +0000"
    }
   ],
   "AMD": [
    {
+    "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
+    "link": "https://www.fool.com/investing/2026/12/20/prediction-a-usd10-000-investment-in-amd-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 11:41:01 +0000"
+   },
+   {
+    "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-amd-arm-betting-big-200-billion-ai-chip-opportunity-beth-kindig/cNdBHEnRadW?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 08:16:03 +0000"
+   },
+   {
     "title": "The Top Stocks to Double Up on for 2027",
     "link": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/?.tsrc=rss",
     "pubDate": "Sat, 19 Dec 2026 16:10:01 +0000"
-   },
-   {
-    "title": "Breakfast News: Two Fools Duel Over AMD",
-    "link": "https://www.fool.com/investing/breakfast-news/2026/12/19/breakfast-news/?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 12:50:02 +0000"
-   },
-   {
-    "title": "OpenAI\u2019s IPO Plans Are Good News for AMD. Here\u2019s the Number That Matters",
-    "link": "https://www.tikr.com/blog/openais-ipo-plans-are-good-news-for-amd-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261219-6gcg5hgw&.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 09:59:35 +0000"
    }
   ],
   "AVGO": [
+   {
+    "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+    "link": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 17:13:13 +0000"
+   },
    {
     "title": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
     "link": "https://www.tikr.com/blog/a-2-8-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261219-3cr6pvr8&.tsrc=rss",
@@ -45,28 +50,23 @@
     "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
     "link": "https://www.fool.com/investing/2026/12/19/broadcom-is-down-28-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
     "pubDate": "Sat, 19 Dec 2026 11:35:02 +0000"
-   },
-   {
-    "title": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
-    "link": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 04:30:04 +0000"
    }
   ],
   "TSM": [
    {
+    "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
+    "link": "https://www.marketbeat.com/articles/tsmcs-226-billion-texas-bet-could-reshape-americas-chipmaking-landscape/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 15:30:00 +0000"
+   },
+   {
+    "title": "Trump Calls TSMC\u2019s Taiwan Chips \u201cMade in China\u201d",
+    "link": "https://247wallst.com/investing/2026/12/20/trump-calls-tsmcs-taiwan-chips-made-in-china/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 14:37:05 +0000"
+   },
+   {
     "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
     "link": "https://www.fool.com/investing/2026/12/19/is-taiwan-semiconductor-stock-a-buy-after-it-picked-texas-for-a-new-chip-plant/?.tsrc=rss",
     "pubDate": "Sat, 19 Dec 2026 20:33:02 +0000"
-   },
-   {
-    "title": "TSMC makes another massive US investment with $22.6 billion move",
-    "link": "https://www.thestreet.com/investing/stocks/tsmc-taiwan-semiconductor-manufacturing?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 19:47:00 +0000"
-   },
-   {
-    "title": "How TSMC is turning Phoenix into nation's microchip capital",
-    "link": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 19:15:07 +0000"
    }
   ],
   "INTC": [
@@ -88,39 +88,44 @@
   ],
   "MU": [
    {
-    "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-    "link": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000"
+    "title": "Export controls are the new hottest issue in AI: What to watch this week",
+    "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000"
    },
    {
-    "title": "Why Is Micron Technology (MU) Spending $25 Billion On U.S. HBM Packaging?",
-    "link": "https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html?.tsrc=rss",
-    "pubDate": "Sun, 20 Dec 2026 00:11:12 +0000"
+    "title": "Investors need to stop chasing the next hot stock in 2027",
+    "link": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000"
    },
    {
-    "title": "Micron\u2019s China Sales Are Down to the \u201cSingle-Digit Range,\u201d Says Its CEO. China\u2019s Order Cuts Target SK Hynix Instead",
-    "link": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g&.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 19:21:03 +0000"
+    "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
+    "link": "https://247wallst.com/investing/2026/12/20/micron-stock-is-down-34-from-its-record-time-to-buy-the-dip/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 16:57:25 +0000"
    }
   ],
   "SNDK": [
    {
-    "title": "NAND Demand Runs \u201cAbove Our Available Supply\u201d Through 2028, Says Micron\u2019s CEO. Sandisk\u2019s Near-Term Hit Looks Temporary",
-    "link": "https://www.tikr.com/blog/nand-demand-runs-above-our-available-supply-through-2028-says-microns-ceo-sandisks-near-term-hit-looks-temporary?ref=yahoofinance&tlnk=yf-261219-7mphq28w&.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 18:50:37 +0000"
+    "title": "5-star analyst resets SanDisk stock price target with blunt warning",
+    "link": "https://www.thestreet.com/investing/stocks/5-star-analyst-resets-sandisk-stock-price-target?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 16:07:00 +0000"
    },
    {
-    "title": "NAND \u201cOver Earned as an Overflow From DRAM.\u201d Sandisk\u2019s Record Profit May Have Been Borrowed",
-    "link": "https://www.tikr.com/blog/nand-over-earned-as-an-overflow-from-dram-sandisks-record-profit-may-have-been-borrowed?ref=yahoofinance&tlnk=yf-261219-cw7hf89w&.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 15:20:48 +0000"
+    "title": "\u201c$16.5 Billion in Customer Guarantees\u201d Back Sandisk\u2019s $88.9 Billion of Floor-Price Contracts. Micron\u2019s NAND Warning Hits Softer Here",
+    "link": "https://www.tikr.com/blog/16-5-billion-in-customer-guarantees-back-sandisks-88-9-billion-of-floor-price-contracts-microns-nand-warning-hits-softer-here?ref=yahoofinance&tlnk=yf-261220-pmxfff9q&.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 15:06:21 +0000"
    },
    {
-    "title": "Sandisk Stock Collapsed 70% From Its June Highs. Here's Why It's a Buy Before 2027",
-    "link": "https://www.fool.com/investing/2026/12/19/sandisk-stock-collapsed-70-from-its-june-highs-here-s-why-it-s-a-buy-before-2027/?.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 12:08:02 +0000"
+    "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
+    "link": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 13:51:51 +0000"
    }
   ],
   "WDC": [
+   {
+    "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
+    "link": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 13:51:51 +0000"
+   },
    {
     "title": "Western Digital Regains Momentum: With WDC Stock Still Undervalued, Wall Street Sees 65% Rally Ahead",
     "link": "https://www.barchart.com/story/news/9354001/western-digital-regains-momentum-with-wdc-stock-still-undervalued-wall-street-sees-65-rally-ahead?.tsrc=rss",
@@ -130,11 +135,6 @@
     "title": "Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It\u2019s Sliding 5% on Micron\u2019s Demand Warning",
     "link": "https://247wallst.com/investing/2026/12/18/stanley-druckenmiller-opened-a-new-western-digital-stake-in-the-third-quarter-today-its-sliding-5-on-microns-demand-warning/?.tsrc=rss",
     "pubDate": "Fri, 18 Dec 2026 17:58:07 +0000"
-   },
-   {
-    "title": "Bank of America Targets $800 for Western Digital\u2014One Clue Explains Why",
-    "link": "https://247wallst.com/investing/2026/12/18/bank-of-america-targets-800-for-western-digital-one-clue-explains-why/?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 17:37:38 +0000"
    }
   ],
   "STX": [
@@ -149,9 +149,9 @@
     "pubDate": "Thu, 17 Dec 2026 17:56:42 +0000"
    },
    {
-    "title": "NAND \u201cOver Earned as an Overflow From DRAM.\u201d Sandisk\u2019s Record Profit May Have Been Borrowed",
-    "link": "https://www.tikr.com/blog/nand-over-earned-as-an-overflow-from-dram-sandisks-record-profit-may-have-been-borrowed?ref=yahoofinance&tlnk=yf-261219-cw7hf89w&.tsrc=rss",
-    "pubDate": "Sat, 19 Dec 2026 15:20:48 +0000"
+    "title": "Billionaire Rajiv Jain\u2019s Firm Added Three New Technology Stocks Worth Nearly $7 Billion",
+    "link": "https://247wallst.com/investing/2026/12/20/billionaire-rajiv-jains-firm-added-three-new-technology-stocks-worth-nearly-7-billion/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 16:37:44 +0000"
    }
   ],
   "SOXX": [
@@ -212,9 +212,9 @@
     "pubDate": "Fri, 18 Dec 2026 16:34:00 +0000"
    },
    {
-    "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html?.tsrc=rss",
-    "pubDate": "Fri, 18 Dec 2026 14:12:38 +0000"
+    "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+    "link": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss",
+    "pubDate": "Sun, 20 Dec 2026 18:07:25 +0000"
    },
    {
     "title": "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here\u2019s What Happens Next",

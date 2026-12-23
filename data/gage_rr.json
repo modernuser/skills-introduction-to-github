@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T03:24:45Z",
+ "generated": "2026-12-23T02:35:42Z",
  "method": "variance-components Gage R&R; parts=tickers, operators=data sources, trials=repeated computations",
  "note": "Measurement system analysis, not a market claim. It asks whether a KPI can be measured consistently \u2014 never whether the KPI predicts anything. Acceptance bands are AIAG (<=10% acceptable, <=30% marginal).",
  "acceptance_bands": {
@@ -83,8 +83,8 @@
    ],
    "repeatability_sd": 0.0,
    "reproducibility_sd": 0.0,
-   "part_variation_sd": 0.22557797,
-   "total_variation_sd": 0.22557797,
+   "part_variation_sd": 0.2269295,
+   "total_variation_sd": 0.2269295,
    "pct_rr": 0.0,
    "pct_repeatability": 0.0,
    "pct_reproducibility": 0.0,

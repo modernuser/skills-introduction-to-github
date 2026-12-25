@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-24T05:59:14Z",
- "coverage": 499,
+ "updated": "2026-12-25T05:56:15Z",
+ "coverage": 501,
  "gainers": [
   {
-   "symbol": "LULU",
-   "name": "Lululemon Athletica",
+   "symbol": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "close": 239.55,
+   "pct": 6.41
+  },
+  {
+   "symbol": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "close": 369.71,
+   "pct": 6.02
+  },
+  {
+   "symbol": "TPR",
+   "name": "Tapestry, Inc.",
    "sector": "Consumer Discretionary",
-   "close": 95.47,
-   "pct": 6.15
+   "close": 129.87,
+   "pct": 5.79
   },
   {
-   "symbol": "EXE",
-   "name": "Expand Energy",
-   "sector": "Energy",
-   "close": 85.89,
-   "pct": 4.96
+   "symbol": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "sector": "Information Technology",
+   "close": 50.92,
+   "pct": 4.92
   },
   {
-   "symbol": "CASY",
-   "name": "Casey's",
-   "sector": "Consumer Staples",
-   "close": 792.37,
-   "pct": 4.54
-  },
-  {
-   "symbol": "MKC",
-   "name": "McCormick & Company",
-   "sector": "Consumer Staples",
-   "close": 47.51,
-   "pct": 4.28
-  },
-  {
-   "symbol": "EQT",
-   "name": "EQT Corporation",
-   "sector": "Energy",
-   "close": 48.24,
-   "pct": 4.08
-  },
-  {
-   "symbol": "GILD",
-   "name": "Gilead Sciences",
-   "sector": "Health Care",
-   "close": 161.97,
-   "pct": 4.05
-  },
-  {
-   "symbol": "FISV",
-   "name": "Fiserv",
+   "symbol": "COIN",
+   "name": "Coinbase",
    "sector": "Financials",
-   "close": 50.58,
-   "pct": 3.82
-  },
-  {
-   "symbol": "GDDY",
-   "name": "GoDaddy",
-   "sector": "Information Technology",
-   "close": 104.96,
-   "pct": 3.64
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Supermicro",
-   "sector": "Information Technology",
-   "close": 27.4,
-   "pct": 3.59
-  },
-  {
-   "symbol": "HCA",
-   "name": "HCA Healthcare",
-   "sector": "Health Care",
-   "close": 509.41,
-   "pct": 3.45
-  }
- ],
- "losers": [
-  {
-   "symbol": "CDNS",
-   "name": "Cadence Design Systems",
-   "sector": "Information Technology",
-   "close": 278.68,
-   "pct": -13.56
-  },
-  {
-   "symbol": "SNPS",
-   "name": "Synopsys",
-   "sector": "Information Technology",
-   "close": 422.41,
-   "pct": -10.61
-  },
-  {
-   "symbol": "LITE",
-   "name": "Lumentum",
-   "sector": "Information Technology",
-   "close": 632.87,
-   "pct": -8.12
-  },
-  {
-   "symbol": "COHR",
-   "name": "Coherent Corp.",
-   "sector": "Information Technology",
-   "close": 261.73,
-   "pct": -8.02
-  },
-  {
-   "symbol": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "close": 226.39,
-   "pct": -7.33
+   "close": 101.72,
+   "pct": 4.78
   },
   {
    "symbol": "SN",
    "name": "SharkNinja",
    "sector": "Consumer Discretionary",
-   "close": 235.76,
-   "pct": -6.95
+   "close": 245.93,
+   "pct": 4.31
   },
   {
-   "symbol": "VRT",
-   "name": "Vertiv",
+   "symbol": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "close": 36.61,
+   "pct": 3.98
+  },
+  {
+   "symbol": "KHC",
+   "name": "Kraft Heinz",
+   "sector": "Consumer Staples",
+   "close": 24.57,
+   "pct": 3.93
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon Enterprise",
    "sector": "Industrials",
-   "close": 181.71,
-   "pct": -6.85
+   "close": 440.53,
+   "pct": 3.92
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "close": 234.54,
+   "pct": 3.64
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "close": 220.35,
+   "pct": -2.67
   },
   {
    "symbol": "CIEN",
    "name": "Ciena",
    "sector": "Information Technology",
-   "close": 274.38,
-   "pct": -6.53
-  },
-  {
-   "symbol": "SNDK",
-   "name": "Sandisk",
-   "sector": "Information Technology",
-   "close": 86.34,
-   "pct": -6.0
+   "close": 267.35,
+   "pct": -2.56
   },
   {
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "sector": "Information Technology",
-   "close": 164.58,
-   "pct": -5.9
+   "close": 160.61,
+   "pct": -2.41
+  },
+  {
+   "symbol": "KEYS",
+   "name": "Keysight Technologies",
+   "sector": "Information Technology",
+   "close": 307.63,
+   "pct": -2.36
+  },
+  {
+   "symbol": "GLW",
+   "name": "Corning Inc.",
+   "sector": "Information Technology",
+   "close": 107.11,
+   "pct": -1.82
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "close": 257.4,
+   "pct": -1.65
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "sector": "Information Technology",
+   "close": 57.07,
+   "pct": -1.6
+  },
+  {
+   "symbol": "Q",
+   "name": "Qnity Electronics",
+   "sector": "Information Technology",
+   "close": 107.67,
+   "pct": -1.54
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "close": 157.95,
+   "pct": -1.52
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "close": 297.52,
+   "pct": -1.52
   }
  ]
 }

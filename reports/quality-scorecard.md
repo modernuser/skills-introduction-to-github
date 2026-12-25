@@ -1,6 +1,6 @@
-# Quality scorecard — 2026-12-24
+# Quality scorecard — 2026-12-25
 
-- Tests: 236 passed in 14.47s
+- Tests: 236 passed in 12.36s
 - Broken internal links: 0
 - Secret-pattern hits: 0
 - Data health: degraded

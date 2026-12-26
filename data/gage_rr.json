@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:44:11Z",
+ "generated": "2026-12-26T02:28:32Z",
  "method": "variance-components Gage R&R; parts=tickers, operators=data sources, trials=repeated computations",
  "note": "Measurement system analysis, not a market claim. It asks whether a KPI can be measured consistently \u2014 never whether the KPI predicts anything. Acceptance bands are AIAG (<=10% acceptable, <=30% marginal).",
  "acceptance_bands": {

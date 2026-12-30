@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-29T07:00:59Z",
+ "updated": "2026-12-30T06:17:08Z",
  "coverage": 501,
  "gainers": [
-  {
-   "symbol": "DLTR",
-   "name": "Dollar Tree",
-   "sector": "Consumer Staples",
-   "close": 153.58,
-   "pct": 4.26
-  },
-  {
-   "symbol": "LRCX",
-   "name": "Lam Research",
-   "sector": "Information Technology",
-   "close": 185.93,
-   "pct": 3.84
-  },
-  {
-   "symbol": "DG",
-   "name": "Dollar General",
-   "sector": "Consumer Staples",
-   "close": 144.42,
-   "pct": 3.52
-  },
-  {
-   "symbol": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "close": 228.06,
-   "pct": 3.5
-  },
-  {
-   "symbol": "HSY",
-   "name": "Hershey Company (The)",
-   "sector": "Consumer Staples",
-   "close": 180.25,
-   "pct": 3.15
-  },
-  {
-   "symbol": "LULU",
-   "name": "Lululemon Athletica",
-   "sector": "Consumer Discretionary",
-   "close": 99.08,
-   "pct": 3.02
-  },
-  {
-   "symbol": "TGT",
-   "name": "Target Corporation",
-   "sector": "Consumer Staples",
-   "close": 162.17,
-   "pct": 2.67
-  },
-  {
-   "symbol": "ZBRA",
-   "name": "Zebra Technologies",
-   "sector": "Information Technology",
-   "close": 334.51,
-   "pct": 2.64
-  },
-  {
-   "symbol": "BBY",
-   "name": "Best Buy",
-   "sector": "Consumer Discretionary",
-   "close": 94.98,
-   "pct": 2.51
-  },
-  {
-   "symbol": "INTC",
-   "name": "Intel",
-   "sector": "Information Technology",
-   "close": 58.44,
-   "pct": 2.4
-  }
- ],
- "losers": [
   {
    "symbol": "MRNA",
    "name": "Moderna",
    "sector": "Health Care",
-   "close": 234.82,
-   "pct": -6.39
+   "close": 251.0,
+   "pct": 6.89
   },
   {
-   "symbol": "EXE",
-   "name": "Expand Energy",
-   "sector": "Energy",
-   "close": 82.36,
-   "pct": -4.39
-  },
-  {
-   "symbol": "HOOD",
-   "name": "Robinhood Markets",
-   "sector": "Financials",
-   "close": 73.83,
-   "pct": -3.67
-  },
-  {
-   "symbol": "EQT",
-   "name": "EQT Corporation",
-   "sector": "Energy",
-   "close": 46.99,
-   "pct": -3.61
-  },
-  {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "sector": "Financials",
-   "close": 98.08,
-   "pct": -3.58
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Supermicro",
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
    "sector": "Information Technology",
-   "close": 26.73,
-   "pct": -3.43
+   "close": 242.5,
+   "pct": 4.99
   },
   {
-   "symbol": "DELL",
-   "name": "Dell Technologies",
+   "symbol": "AKAM",
+   "name": "Akamai Technologies",
    "sector": "Information Technology",
-   "close": 357.63,
-   "pct": -3.27
+   "close": 122.0,
+   "pct": 4.02
   },
   {
-   "symbol": "NCLH",
-   "name": "Norwegian Cruise Line Holdings",
+   "symbol": "VLO",
+   "name": "Valero Energy",
+   "sector": "Energy",
+   "close": 377.71,
+   "pct": 3.18
+  },
+  {
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "close": 261.85,
+   "pct": 3.11
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "close": 376.57,
+   "pct": 3.06
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "close": 208.01,
+   "pct": 2.57
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "close": 87.39,
+   "pct": 2.39
+  },
+  {
+   "symbol": "GEN",
+   "name": "Gen Digital",
+   "sector": "Information Technology",
+   "close": 33.33,
+   "pct": 2.36
+  },
+  {
+   "symbol": "TPR",
+   "name": "Tapestry, Inc.",
    "sector": "Consumer Discretionary",
-   "close": 17.9,
-   "pct": -2.98
-  },
+   "close": 133.83,
+   "pct": 2.29
+  }
+ ],
+ "losers": [
   {
-   "symbol": "ECHO",
-   "name": "EchoStar",
-   "sector": "Communication Services",
-   "close": 99.92,
-   "pct": -2.89
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "close": 712.35,
+   "pct": -4.54
   },
   {
    "symbol": "RDDT",
    "name": "Reddit",
    "sector": "Communication Services",
-   "close": 112.08,
-   "pct": -2.77
+   "close": 107.67,
+   "pct": -3.93
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "close": 220.31,
+   "pct": -3.4
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "close": 58.86,
+   "pct": -3.29
+  },
+  {
+   "symbol": "PODD",
+   "name": "Insulet Corporation",
+   "sector": "Health Care",
+   "close": 139.4,
+   "pct": -3.1
+  },
+  {
+   "symbol": "XYZ",
+   "name": "Block, Inc.",
+   "sector": "Financials",
+   "close": 72.64,
+   "pct": -2.87
+  },
+  {
+   "symbol": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "close": 8.68,
+   "pct": -2.69
+  },
+  {
+   "symbol": "ROIV",
+   "name": "Roivant Sciences",
+   "sector": "Health Care",
+   "close": 42.67,
+   "pct": -2.69
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "close": 208.51,
+   "pct": -2.63
+  },
+  {
+   "symbol": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "close": 15.22,
+   "pct": -2.62
   }
  ]
 }

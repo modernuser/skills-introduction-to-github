@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-30T06:17:08Z",
+ "updated": "2026-12-31T06:14:21Z",
  "coverage": 501,
  "gainers": [
-  {
-   "symbol": "MRNA",
-   "name": "Moderna",
-   "sector": "Health Care",
-   "close": 251.0,
-   "pct": 6.89
-  },
   {
    "symbol": "OKTA",
    "name": "Okta, Inc.",
    "sector": "Information Technology",
-   "close": 242.5,
-   "pct": 4.99
-  },
-  {
-   "symbol": "AKAM",
-   "name": "Akamai Technologies",
-   "sector": "Information Technology",
-   "close": 122.0,
-   "pct": 4.02
-  },
-  {
-   "symbol": "VLO",
-   "name": "Valero Energy",
-   "sector": "Energy",
-   "close": 377.71,
-   "pct": 3.18
-  },
-  {
-   "symbol": "PSX",
-   "name": "Phillips 66",
-   "sector": "Energy",
-   "close": 261.85,
-   "pct": 3.11
-  },
-  {
-   "symbol": "MPC",
-   "name": "Marathon Petroleum",
-   "sector": "Energy",
-   "close": 376.57,
-   "pct": 3.06
-  },
-  {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "sector": "Information Technology",
-   "close": 208.01,
-   "pct": 2.57
-  },
-  {
-   "symbol": "FLEX",
-   "name": "Flex Ltd.",
-   "sector": "Information Technology",
-   "close": 87.39,
-   "pct": 2.39
+   "close": 254.05,
+   "pct": 4.76
   },
   {
    "symbol": "GEN",
    "name": "Gen Digital",
    "sector": "Information Technology",
-   "close": 33.33,
-   "pct": 2.36
+   "close": 34.86,
+   "pct": 4.59
   },
   {
-   "symbol": "TPR",
-   "name": "Tapestry, Inc.",
-   "sector": "Consumer Discretionary",
-   "close": 133.83,
-   "pct": 2.29
+   "symbol": "ABT",
+   "name": "Abbott Laboratories",
+   "sector": "Health Care",
+   "close": 111.44,
+   "pct": 4.17
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "close": 202.44,
+   "pct": 3.79
+  },
+  {
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "close": 259.88,
+   "pct": 3.54
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "close": 272.1,
+   "pct": 3.41
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "close": 214.82,
+   "pct": 3.27
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "close": 522.92,
+   "pct": 3.0
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai Technologies",
+   "sector": "Information Technology",
+   "close": 125.32,
+   "pct": 2.72
+  },
+  {
+   "symbol": "P",
+   "name": "Everpure",
+   "sector": "Information Technology",
+   "close": 139.17,
+   "pct": 2.6
   }
  ],
  "losers": [
   {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "sector": "Information Technology",
-   "close": 712.35,
-   "pct": -4.54
-  },
-  {
-   "symbol": "RDDT",
-   "name": "Reddit",
-   "sector": "Communication Services",
-   "close": 107.67,
-   "pct": -3.93
-  },
-  {
-   "symbol": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "close": 220.31,
-   "pct": -3.4
-  },
-  {
-   "symbol": "UBER",
-   "name": "Uber",
-   "sector": "Industrials",
-   "close": 58.86,
-   "pct": -3.29
-  },
-  {
-   "symbol": "PODD",
-   "name": "Insulet Corporation",
-   "sector": "Health Care",
-   "close": 139.4,
-   "pct": -3.1
-  },
-  {
-   "symbol": "XYZ",
-   "name": "Block, Inc.",
-   "sector": "Financials",
-   "close": 72.64,
-   "pct": -2.87
-  },
-  {
    "symbol": "SKYD",
    "name": "Skydance",
    "sector": "Communication Services",
-   "close": 8.68,
-   "pct": -2.69
+   "close": 8.13,
+   "pct": -6.34
   },
   {
-   "symbol": "ROIV",
-   "name": "Roivant Sciences",
-   "sector": "Health Care",
-   "close": 42.67,
-   "pct": -2.69
-  },
-  {
-   "symbol": "BE",
-   "name": "Bloom Energy",
-   "sector": "Industrials",
-   "close": 208.51,
-   "pct": -2.63
+   "symbol": "LEN",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "close": 60.63,
+   "pct": -4.2
   },
   {
    "symbol": "RKT",
    "name": "Rocket Companies",
    "sector": "Financials",
-   "close": 15.22,
-   "pct": -2.62
+   "close": 14.61,
+   "pct": -4.01
+  },
+  {
+   "symbol": "FIS",
+   "name": "Fidelity National Information Services",
+   "sector": "Financials",
+   "close": 23.96,
+   "pct": -3.97
+  },
+  {
+   "symbol": "FICO",
+   "name": "Fair Isaac",
+   "sector": "Information Technology",
+   "close": 604.73,
+   "pct": -3.97
+  },
+  {
+   "symbol": "FISV",
+   "name": "Fiserv",
+   "sector": "Financials",
+   "close": 48.39,
+   "pct": -3.62
+  },
+  {
+   "symbol": "EBAY",
+   "name": "eBay Inc.",
+   "sector": "Consumer Discretionary",
+   "close": 95.34,
+   "pct": -3.56
+  },
+  {
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "close": 93.3,
+   "pct": -3.22
+  },
+  {
+   "symbol": "VYLR",
+   "name": "Vylor",
+   "sector": "Consumer Staples",
+   "close": 65.01,
+   "pct": -3.1
+  },
+  {
+   "symbol": "LYB",
+   "name": "LyondellBasell",
+   "sector": "Materials",
+   "close": 46.95,
+   "pct": -3.02
   }
  ]
 }

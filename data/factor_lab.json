@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T02:49:07Z",
+ "generated": "2026-12-31T02:53:05Z",
  "method": "expanding-window walk-forward OLS; features standardized on training data only; returns winsorized at 4.0 MAD-sigmas",
  "note": "A diagnostic of feature predictability, not a forecast and not a recommendation. Out-of-sample R-squared near zero is the expected result for next-day returns; compare each reading against its noise_control, which measures a feature known to have no predictive power.",
  "min_train_sessions": 120,
- "median_oos_r2": -0.0116,
+ "median_oos_r2": -0.0114,
  "symbols_evaluated": 13,
  "results": [
   {
@@ -14,22 +14,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0116,
-    "information_coefficient": 0.025,
-    "ic_t_stat": 0.47,
-    "direction_agreement_pct": 48.6
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0131,
+    "information_coefficient": 0.0304,
+    "ic_t_stat": 0.58,
+    "direction_agreement_pct": 48.9
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0088,
-    "information_coefficient": -0.0034,
-    "ic_t_stat": -0.06,
-    "direction_agreement_pct": 48.9
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0106,
+    "information_coefficient": 0.0086,
+    "ic_t_stat": 0.16,
+    "direction_agreement_pct": 50.3
    }
   },
   {
@@ -40,22 +40,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
     "oos_r2": -0.0085,
-    "information_coefficient": -0.0383,
-    "ic_t_stat": -0.73,
-    "direction_agreement_pct": 53.6
+    "information_coefficient": -0.0404,
+    "ic_t_stat": -0.77,
+    "direction_agreement_pct": 53.1
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0023,
-    "information_coefficient": 0.0195,
-    "ic_t_stat": 0.37,
-    "direction_agreement_pct": 53.3
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0057,
+    "information_coefficient": -0.0119,
+    "ic_t_stat": -0.23,
+    "direction_agreement_pct": 48.9
    }
   },
   {
@@ -66,22 +66,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0116,
-    "information_coefficient": 0.0293,
-    "ic_t_stat": 0.56,
-    "direction_agreement_pct": 51.4
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0114,
+    "information_coefficient": 0.0239,
+    "ic_t_stat": 0.45,
+    "direction_agreement_pct": 51.1
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0073,
-    "information_coefficient": 0.0365,
-    "ic_t_stat": 0.69,
-    "direction_agreement_pct": 49.7
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0072,
+    "information_coefficient": -0.1014,
+    "ic_t_stat": -1.92,
+    "direction_agreement_pct": 51.7
    }
   },
   {
@@ -92,22 +92,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": 0.0032,
-    "information_coefficient": 0.0713,
-    "ic_t_stat": 1.35,
-    "direction_agreement_pct": 54.2
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": 0.003,
+    "information_coefficient": 0.0709,
+    "ic_t_stat": 1.34,
+    "direction_agreement_pct": 53.9
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0053,
-    "information_coefficient": 0.0077,
-    "ic_t_stat": 0.15,
-    "direction_agreement_pct": 50.6
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0059,
+    "information_coefficient": -0.0856,
+    "ic_t_stat": -1.62,
+    "direction_agreement_pct": 51.4
    }
   },
   {
@@ -118,22 +118,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0134,
-    "information_coefficient": -0.127,
-    "ic_t_stat": -2.41,
-    "direction_agreement_pct": 48.6
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0141,
+    "information_coefficient": -0.1359,
+    "ic_t_stat": -2.57,
+    "direction_agreement_pct": 48.3
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.008,
-    "information_coefficient": -0.0646,
-    "ic_t_stat": -1.22,
-    "direction_agreement_pct": 48.1
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0064,
+    "information_coefficient": -0.0525,
+    "ic_t_stat": -0.99,
+    "direction_agreement_pct": 48.3
    }
   },
   {
@@ -144,48 +144,48 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0105,
-    "information_coefficient": -0.1263,
-    "ic_t_stat": -2.39,
-    "direction_agreement_pct": 52.5
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0104,
+    "information_coefficient": -0.1289,
+    "ic_t_stat": -2.44,
+    "direction_agreement_pct": 52.8
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0078,
-    "information_coefficient": -0.0943,
-    "ic_t_stat": -1.79,
-    "direction_agreement_pct": 53.1
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0095,
+    "information_coefficient": -0.1154,
+    "ic_t_stat": -2.19,
+    "direction_agreement_pct": 52.8
    }
   },
   {
    "symbol": "SNDK",
-   "sessions": 471,
-   "rows_modelled": 450,
+   "sessions": 472,
+   "rows_modelled": 451,
    "returns_winsorized": 7,
    "features": {
     "evaluated": true,
-    "oos_sessions": 330,
+    "oos_sessions": 331,
     "first_oos": "2025-09-05",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0159,
-    "information_coefficient": -0.0445,
-    "ic_t_stat": -0.81,
-    "direction_agreement_pct": 53.3
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0158,
+    "information_coefficient": -0.0422,
+    "ic_t_stat": -0.77,
+    "direction_agreement_pct": 53.2
    },
    "noise_control": {
     "evaluated": true,
-    "oos_sessions": 330,
+    "oos_sessions": 331,
     "first_oos": "2025-09-05",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0077,
-    "information_coefficient": -0.0606,
-    "ic_t_stat": -1.1,
-    "direction_agreement_pct": 54.2
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0102,
+    "information_coefficient": -0.0233,
+    "ic_t_stat": -0.42,
+    "direction_agreement_pct": 53.5
    }
   },
   {
@@ -196,22 +196,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0082,
-    "information_coefficient": -0.0195,
-    "ic_t_stat": -0.37,
-    "direction_agreement_pct": 55.3
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0083,
+    "information_coefficient": -0.0155,
+    "ic_t_stat": -0.29,
+    "direction_agreement_pct": 55.8
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0052,
-    "information_coefficient": -0.018,
-    "ic_t_stat": -0.34,
-    "direction_agreement_pct": 56.4
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0017,
+    "information_coefficient": 0.0245,
+    "ic_t_stat": 0.46,
+    "direction_agreement_pct": 56.7
    }
   },
   {
@@ -222,21 +222,21 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0137,
-    "information_coefficient": -0.1102,
-    "ic_t_stat": -2.09,
-    "direction_agreement_pct": 55.3
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0132,
+    "information_coefficient": -0.1035,
+    "ic_t_stat": -1.96,
+    "direction_agreement_pct": 55.6
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": 0.0055,
-    "information_coefficient": 0.0847,
-    "ic_t_stat": 1.6,
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0071,
+    "information_coefficient": -0.0512,
+    "ic_t_stat": -0.97,
     "direction_agreement_pct": 56.1
    }
   },
@@ -248,22 +248,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
     "oos_r2": -0.0061,
-    "information_coefficient": -0.0108,
-    "ic_t_stat": -0.2,
+    "information_coefficient": -0.0111,
+    "ic_t_stat": -0.21,
     "direction_agreement_pct": 56.4
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0065,
-    "information_coefficient": -0.021,
-    "ic_t_stat": -0.4,
-    "direction_agreement_pct": 56.1
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0147,
+    "information_coefficient": -0.0609,
+    "ic_t_stat": -1.15,
+    "direction_agreement_pct": 54.7
    }
   },
   {
@@ -274,22 +274,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0106,
-    "information_coefficient": -0.0441,
-    "ic_t_stat": -0.84,
-    "direction_agreement_pct": 55.0
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0107,
+    "information_coefficient": -0.046,
+    "ic_t_stat": -0.87,
+    "direction_agreement_pct": 55.3
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0072,
-    "information_coefficient": -0.0655,
-    "ic_t_stat": -1.24,
-    "direction_agreement_pct": 55.6
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0085,
+    "information_coefficient": -0.0354,
+    "ic_t_stat": -0.67,
+    "direction_agreement_pct": 51.9
    }
   },
   {
@@ -300,22 +300,22 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
     "oos_r2": -0.012,
-    "information_coefficient": -0.104,
-    "ic_t_stat": -1.97,
+    "information_coefficient": -0.1002,
+    "ic_t_stat": -1.9,
     "direction_agreement_pct": 50.0
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0034,
-    "information_coefficient": 0.0282,
-    "ic_t_stat": 0.53,
-    "direction_agreement_pct": 53.9
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": 0.0012,
+    "information_coefficient": 0.0114,
+    "ic_t_stat": 0.22,
+    "direction_agreement_pct": 53.6
    }
   },
   {
@@ -326,21 +326,21 @@
    "features": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
     "oos_r2": -0.0285,
-    "information_coefficient": -0.0875,
-    "ic_t_stat": -1.66,
-    "direction_agreement_pct": 48.3
+    "information_coefficient": -0.0812,
+    "ic_t_stat": -1.54,
+    "direction_agreement_pct": 48.6
    },
    "noise_control": {
     "evaluated": true,
     "oos_sessions": 360,
-    "first_oos": "2025-07-24",
-    "last_oos": "2026-12-28",
-    "oos_r2": -0.0101,
-    "information_coefficient": -0.0837,
-    "ic_t_stat": -1.59,
+    "first_oos": "2025-07-25",
+    "last_oos": "2026-12-29",
+    "oos_r2": -0.0065,
+    "information_coefficient": -0.0643,
+    "ic_t_stat": -1.22,
     "direction_agreement_pct": 50.8
    }
   }

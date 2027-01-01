@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T02:52:50Z",
+ "generated": "2027-01-01T06:48:37Z",
  "market": {
   "session": "closed",
   "label": "Closed",
-  "now_et": "2026-12-31 21:52 EST",
+  "now_et": "2027-01-01 01:48 EST",
   "next": "pre-market open",
   "next_at_et": "2027-01-04 04:00 EST",
-  "minutes_to_next": 4687,
+  "minutes_to_next": 4451,
   "last_close_et": "2026-12-31 16:00 EST",
   "max_expected_age_hours": 100
  },
- "duration_ms": 9,
+ "duration_ms": 8,
  "source_errors": [],
  "primary_source_failures_count": 35,
  "week52_ranges": {
@@ -20,34 +20,34 @@
  "files": {
   "quotes": {
    "present": true,
-   "updated": "2027-01-01T01:59:18Z",
+   "updated": "2027-01-01T06:48:28Z",
    "records": 35,
-   "newest_record_age_days": 2,
-   "sessions_behind_last_close": 1,
+   "newest_record_age_days": 1,
+   "sessions_behind_last_close": 0,
    "status": "ok"
   },
   "news": {
    "present": true,
    "status": "ok",
-   "updated": "2027-01-01T01:59:20Z",
+   "updated": "2027-01-01T06:48:31Z",
    "records": 13
   },
   "movers": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-31T06:14:21Z",
+   "updated": "2027-01-01T06:48:37Z",
    "records": 20
   },
   "rotation": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-30",
-   "records": 100
+   "updated": "2026-12-31",
+   "records": 92
   },
   "portfolios": {
    "present": true,
    "status": "ok",
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "records": 4
   },
   "extended": {

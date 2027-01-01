@@ -12,82 +12,82 @@
      "name": "NVIDIA",
      "shares": 4.399395,
      "start_close": 206.64,
-     "last_close": 136.67
+     "last_close": 134.85
     },
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices",
      "shares": 1.875807,
      "start_close": 484.64,
-     "last_close": 473.05
+     "last_close": 466.37
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom",
      "shares": 2.31775,
      "start_close": 392.23,
-     "last_close": 393.69
+     "last_close": 386.85
     },
     {
      "symbol": "TSM",
      "name": "TSMC",
      "shares": 2.238534,
      "start_close": 406.11,
-     "last_close": 341.38
+     "last_close": 339.09
     },
     {
      "symbol": "INTC",
      "name": "Intel",
      "shares": 9.99001,
      "start_close": 91.0,
-     "last_close": 56.57
+     "last_close": 55.52
     },
     {
      "symbol": "MU",
      "name": "Micron Technology",
      "shares": 1.09595,
      "start_close": 829.5,
-     "last_close": 698.22
+     "last_close": 680.03
     },
     {
      "symbol": "SNDK",
      "name": "SanDisk",
      "shares": 0.705799,
      "start_close": 1288.03,
-     "last_close": 85.55
+     "last_close": 83.77
     },
     {
      "symbol": "WDC",
      "name": "Western Digital",
      "shares": 1.72431,
      "start_close": 527.22,
-     "last_close": 352.82
+     "last_close": 346.05
     },
     {
      "symbol": "STX",
      "name": "Seagate Technology",
      "shares": 1.093893,
      "start_close": 831.06,
-     "last_close": 606.58
+     "last_close": 599.93
     },
     {
      "symbol": "SOXX",
      "name": "iShares Semiconductor ETF",
      "shares": 1.790677,
      "start_close": 507.68,
-     "last_close": 137.82
+     "last_close": 135.67
     },
     {
      "symbol": "SOXL",
      "name": "Direxion Semi Bull 3X",
      "shares": 7.789315,
      "start_close": 116.71,
-     "last_close": 35.42
+     "last_close": 33.7
     }
    ],
-   "value": 6350.61,
-   "return_pct": -36.49,
-   "alpha_pp": -32.79
+   "value": 6241.21,
+   "return_pct": -37.59,
+   "alpha_pp": -33.07
   },
   "dartboard": {
    "label": "Dartboard (random)",
@@ -97,82 +97,82 @@
      "name": "Tractor Supply",
      "shares": 28.311769,
      "start_close": 32.11,
-     "last_close": 36.15
+     "last_close": 35.22
     },
     {
      "symbol": "CAH",
      "name": "Cardinal Health",
      "shares": 3.85862,
      "start_close": 235.6,
-     "last_close": 282.94
+     "last_close": 280.96
     },
     {
      "symbol": "CVX",
      "name": "Chevron Corporation",
      "shares": 4.705927,
      "start_close": 193.18,
-     "last_close": 213.12
+     "last_close": 215.87
     },
     {
      "symbol": "KO",
      "name": "Coca-Cola Company (The)",
      "shares": 10.466163,
      "start_close": 86.86,
-     "last_close": 94.11
+     "last_close": 93.24
     },
     {
      "symbol": "MTD",
      "name": "Mettler Toledo",
      "shares": 0.629129,
      "start_close": 1445.0,
-     "last_close": 1672.9399
+     "last_close": 1660.33
     },
     {
      "symbol": "FDXF",
      "name": "FedEx Freight",
      "shares": 6.539281,
      "start_close": 139.02,
-     "last_close": 121.29
+     "last_close": 119.76
     },
     {
      "symbol": "ANET",
      "name": "Arista Networks",
      "shares": 4.916928,
      "start_close": 184.89,
-     "last_close": 233.24
+     "last_close": 228.02
     },
     {
      "symbol": "SPG",
      "name": "Simon Property Group",
      "shares": 3.967058,
      "start_close": 229.16,
-     "last_close": 221.99
+     "last_close": 218.4
     },
     {
      "symbol": "EFX",
      "name": "Equifax",
      "shares": 5.22136,
      "start_close": 174.11,
-     "last_close": 170.14
+     "last_close": 169.6
     },
     {
      "symbol": "RF",
      "name": "Regions Financial Corporation",
      "shares": 28.878364,
      "start_close": 31.48,
-     "last_close": 24.14
+     "last_close": 24.04
     },
     {
      "symbol": "NSC",
      "name": "Norfolk Southern",
      "shares": 2.700404,
      "start_close": 336.65,
-     "last_close": 331.41
+     "last_close": 329.32
     }
    ],
-   "value": 10456.67,
-   "return_pct": 4.57,
-   "alpha_pp": 8.27
+   "value": 10357.34,
+   "return_pct": 3.57,
+   "alpha_pp": 8.09
   },
   "spy": {
    "label": "Just buy SPY",
@@ -182,11 +182,11 @@
      "name": "SPY",
      "shares": 13.198358,
      "start_close": 757.67,
-     "last_close": 729.61
+     "last_close": 723.41
     }
    ],
-   "value": 9629.65,
-   "return_pct": -3.7,
+   "value": 9547.82,
+   "return_pct": -4.52,
    "alpha_pp": 0.0
   },
   "trend": {
@@ -200,75 +200,75 @@
      "name": "Palo Alto Networks",
      "shares": 2.729705,
      "start_close": 366.34,
-     "last_close": 522.92
+     "last_close": 514.17
     },
     {
      "symbol": "HUM",
      "name": "Humana",
      "shares": 2.761211,
      "start_close": 362.16,
-     "last_close": 442.23
+     "last_close": 439.6
     },
     {
      "symbol": "DVA",
      "name": "DaVita",
      "shares": 4.386157,
      "start_close": 227.99,
-     "last_close": 162.35
+     "last_close": 160.98
     },
     {
      "symbol": "CVS",
      "name": "CVS Health",
      "shares": 9.576709,
      "start_close": 104.42,
-     "last_close": 79.69
+     "last_close": 79.63
     },
     {
      "symbol": "STT",
      "name": "State Street Corporation",
      "shares": 5.398694,
      "start_close": 185.23,
-     "last_close": 155.74
+     "last_close": 153.56
     },
     {
      "symbol": "MNST",
      "name": "Monster Beverage",
      "shares": 10.617966,
      "start_close": 94.18,
-     "last_close": 43.93
+     "last_close": 43.85
     },
     {
      "symbol": "BXP",
      "name": "BXP, Inc.",
      "shares": 14.150276,
      "start_close": 70.67,
-     "last_close": 62.58
+     "last_close": 60.77
     },
     {
      "symbol": "MET",
      "name": "MetLife",
      "shares": 10.40258,
      "start_close": 96.13,
-     "last_close": 92.15
+     "last_close": 91.92
     },
     {
      "symbol": "AIZ",
      "name": "Assurant",
      "shares": 3.554797,
      "start_close": 281.31,
-     "last_close": 305.8
+     "last_close": 303.51
     },
     {
      "symbol": "GL",
      "name": "Globe Life",
      "shares": 5.437738,
      "start_close": 183.9,
-     "last_close": 141.13
+     "last_close": 140.89
     }
    ],
-   "value": 9129.61,
-   "return_pct": -8.7,
-   "alpha_pp": -3.3
+   "value": 9041.82,
+   "return_pct": -9.58,
+   "alpha_pp": -3.37
   }
  },
  "history": [
@@ -1621,7 +1621,14 @@
    "dartboard": 4.57,
    "spy": -3.7,
    "trend": -8.7
+  },
+  {
+   "date": "2026-12-31",
+   "owner": -37.59,
+   "dartboard": 3.57,
+   "spy": -4.52,
+   "trend": -9.58
   }
  ],
- "asof": "2026-12-30"
+ "asof": "2026-12-31"
 }

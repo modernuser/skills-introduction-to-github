@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:52:38Z",
+ "generated": "2027-01-02T02:50:48Z",
  "note": "Measurements of what already happened. No KPI here ranks by expected return, and none is a forecast or advice.",
  "return_windows": [
   1,
@@ -6144,7 +6144,7 @@
     "trend_r2_90d": 0.3826,
     "slope_annual_pct": -21.01,
     "max_drawdown_90d": -16.84,
-    "volume_surge": 0.985
+    "volume_surge": 0.987
    },
    "returns": {
     "r1": -2.66,
